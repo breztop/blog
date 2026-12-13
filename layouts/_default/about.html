@@ -1,0 +1,48 @@
+{{ define "main" }}
+<div class="letter dossier">
+<header>
+  <small>{{ i18n "brandLine" }}　 /　 breeze</small>
+  <h1>微风中的快乐</h1>
+  <p>{{ i18n "introText" }}</p>
+  <nav><a href="mailto:breztop@qq.com">{{ i18n "contactMe" }} ↗</a><a href="#elsewhere">{{ i18n "myLinks" }} ↓</a></nav>
+</header>
+<section class="resume">
+  <h2>{{ i18n "expertise" }}</h2>
+  <dl>
+    <dt>{{ i18n "devLabel" }}</dt><dd>{{ i18n "devDesc" }}</dd>
+    <dt>{{ i18n "netLabel" }}</dt><dd>{{ i18n "netDesc" }}</dd>
+    <dt>{{ i18n "aiLabel" }}</dt><dd>{{ i18n "aiDesc" }}</dd>
+    <dt>{{ i18n "gameLabel" }}</dt><dd>{{ i18n "gameDesc" }}</dd>
+  </dl>
+  <h2>{{ i18n "samplesHeading" }}</h2>
+  <div class="samples">
+    {{ range slice (slice "Plotshot" (i18n "plotshotDesc") ("creation/godot/plotshot-devlog-01/" | relLangURL)) (slice (i18n "playgroundName") (i18n "playgroundDesc") "https://brez.top/") (slice (i18n "cppNotes") (i18n "cppDesc") ("tech/cpp/" | relLangURL)) (slice (i18n "networkNotes") (i18n "networkDesc") ("tech/packet-capture/" | relLangURL)) }}
+    <a href="{{ index . 2 }}"><b>{{ index . 0 }} ↗</b><small>{{ index . 1 }}</small></a>
+    {{ end }}
+  </div>
+  <h2>{{ i18n "collabHeading" }}</h2>
+  <p>{{ i18n "collabText" }}</p>
+</section>
+<details class="bio"><summary>{{ i18n "moreAbout" }}</summary><div class="post-content">{{ .Content }}</div></details>
+<section id="elsewhere">
+<h2>{{ i18n "elsewhere" }}</h2>
+<div class="portals">
+{{ range slice
+  (slice (i18n "playIcon") (i18n "playgroundName") (i18n "playPortal") site.Params.profile)
+  (slice (i18n "workIcon") (i18n "portfolioName") (i18n "portfolioDesc") "https://brez.top/project-show/")
+  (slice (i18n "foodIcon") (i18n "foodName") (i18n "foodDesc") "https://brez.top/snack-town/")
+  (slice "〈〉" "GitHub" (i18n "githubDesc") site.Params.github)
+  (slice "▷" (i18n "videoSite") (i18n "videoDesc") site.Params.bilibili)
+  (slice "◌" (i18n "rssLabel") (i18n "rssDesc") ("index.xml" | relLangURL)) }}
+<a href="{{ index . 3 }}"><i aria-hidden="true">{{ index . 0 }}</i><span><b>{{ index . 1 }}</b><small>{{ index . 2 }}</small></span><em aria-hidden="true">↗</em></a>
+{{ end }}
+</div>
+</section>
+<footer id="contact">
+<h2>{{ i18n "writeHeading" }}</h2>
+<p>{{ i18n "writeText" }}</p>
+<a class="mail" href="mailto:breztop@qq.com">breztop@qq.com ↗</a>　<button data-name="breztop@qq.com">{{ i18n "copyEmail" }}</button>
+<p>{{ i18n "wechatLabel" }}「{{ site.Title }}」　<button data-name="{{ site.Title }}">{{ i18n "copyName" }}</button></p>
+</footer>
+</div>
+{{ end }}

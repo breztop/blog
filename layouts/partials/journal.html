@@ -1,0 +1,62 @@
+{{- $pager := .Paginator -}}
+{{- $first := eq $pager.PageNumber 1 -}}
+<div class="edition">
+  {{ $picks := slice }}
+  {{ if $first }}
+  <div class="wing-controls" hidden>
+    <button aria-controls="author-wing" aria-expanded="true">{{ i18n "wingAuthor" }}</button>
+    <button id="focus-mode" data-expand="{{ i18n "expandSides" }}">{{ i18n "focusMode" }}</button>
+    <button aria-controls="reading-wing" aria-expanded="true">{{ i18n "wingPicks" }}</button>
+  </div>
+  {{ partial "advertising.html" . }}
+  {{ $other := slice }}
+  {{ range site.Params.picks }}
+    {{ with site.GetPage . }}
+      {{ if and (not .Params.archiveOnly) (not (in $pager.Pages .)) }}
+        {{ if lt (len $picks) 3 }}{{ $picks = $picks | append . }}
+        {{ else }}{{ $other = $other | append . }}{{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ partial "wings.html" (dict "count" $pager.TotalNumberOfElements "other" (first 2 $other)) }}
+  {{ end }}
+<div class="journal">
+  <section class="stream" aria-labelledby="latest">
+    <h1 class="visually-hidden">{{ site.Title }}</h1><h2 id="latest" class="stream-title">{{ if $first }}{{ i18n "latestHeading" }}{{ else }}{{ i18n "olderPage" $pager.PageNumber }}{{ end }}
+      <a href="/{{ site.Language.Lang }}/articles/">{{ i18n "allCount" $pager.TotalNumberOfElements }} →</a>
+    </h2>
+    <div id="stories">
+      {{ range $index, $page := $pager.Pages }}
+        {{ partial "story.html" (dict "page" $page "photo" (eq $index 0) "lead" (eq $index 0)) }}
+
+      {{ end }}
+    </div>
+    <nav class="more" aria-label="{{ i18n "pageNav" }}">
+      {{ if $first }}<a href="/{{ site.Language.Lang }}/articles/">{{ i18n "browseAll" }} →</a>
+      {{ else }}
+        {{ with $pager.Prev }}<a href="{{ .URL }}">← {{ i18n "prevPage" }}</a>{{ end }}
+        {{ with $pager.Next }}<a href="{{ .URL }}">{{ i18n "nextPage" }} →</a>{{ end }}
+      {{ end }}
+    </nav>
+  </section>
+  {{ if $first }}
+    {{ with $picks }}
+    <section class="selection" aria-labelledby="selected">
+      <h2 class="stream-title" id="selected">{{ i18n "featuredPosts" }} <a href="/{{ site.Language.Lang }}/series/">{{ i18n "seriesLink" }} →</a></h2>
+      <div class="spread">{{ range . }}{{ partial "story.html" (dict "page" . "photo" true "lead" false) }}{{ end }}</div>
+    </section>
+    {{ end }}
+    <section class="explore">
+      <h2 class="stream-title">{{ i18n "topicsHeading" }}</h2>
+      <nav class="topics">{{ range site.Params.mainSections | append "tags" }}
+      {{ with site.GetPage . }}<a class="tag-item" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</nav>
+    </section>
+  {{ end }}
+  <dialog id="peek" aria-labelledby="peek-title">
+    <form method="dialog"><button autofocus aria-label="{{ i18n "closePreview" }}">{{ i18n "dialogClose" }}</button></form>
+    <h2 id="peek-title"></h2>
+    <p aria-live="polite"></p>
+    <a>{{ i18n "fullStory" }} →</a>
+  </dialog>
+</div>
+</div>

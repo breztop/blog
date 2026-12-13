@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+ <g class="distant">
+  <path fill="var(--far)" d="M0 274L105 361 150 338 183 355 295 250 458 395 666 328 980 218 1245 371 1369 289 1424 310 1463 251 1502 281 1537 247 1600 303V613H0Z"/>
+  <path fill="var(--hill)" d="M0 306L199 480 312 375 545 456 735 377 1210 405 1355 305 1459 437 1600 325V671H0Z"/>
+  <path fill="var(--pine)" opacity=".7" d="M0 427Q113 373 228 503T1300 517Q1509 380 1600 461V640H0Z"/>
+ </g>
+ <path class="fog" fill="var(--haze)" d="M-100 367Q127 415 244 384T561 456L-100 420ZM1173 405Q1304 359 1487 416T1741 376L1724 481Z"/>
+ <path fill="var(--water)" d="M0 581H1600V900H0Z"/>
+ <g fill="var(--rock)">
+  <path d="M0 532H1600V547H0ZM0 545H370V651H349V599A44 44 0 0 0 261 599V651H244V599A44 44 0 0 0 156 599V651H139V599A44 44 0 0 0 51 599V651H0ZM1226 545H1600V667H1556V602A44 44 0 0 0 1468 602V667H1451V602A44 44 0 0 0 1363 602V667H1346V602A44 44 0 0 0 1258 602V667H1226Z"/>
+  <path stroke="var(--sand)" stroke-width="3" d="M0 538H1600"/>
+  <path stroke="currentColor" stroke-dasharray="2 9" stroke-width="10" d="M0 527H1600"/>
+ </g>
+ <path fill="var(--pine)" d="M0 585Q113 634 192 616T446 712L1190 618Q1387 656 1600 568V900H0Z"/>
+ <path fill="var(--gold)" d="M0 664Q122 634 216 711T1314 735Q1476 564 1600 638V900H0Z"/>
+ <path fill="var(--sand)" d="M1518 661Q1390 692 1500 765T1356 890L1423 893Q1612 826 1526 767T1518 661Z"/>
+ <g transform="translate(1510 654)">
+  <path fill="var(--rock)" d="M-51-94H-36V-49H-51Z"/>
+  <path fill="var(--sand)" d="M-75-41H15L47-72 76-41V5H-75Z"/>
+  <path fill="#964630" d="M-88-43L-53-83H45L14-43ZM9-44L47-86 86-44H73L47-71 21-44Z"/>
+  <path fill="var(--rock)" d="M-58-31H-39V-12H-58ZM-21-31H-2V-12H-21ZM34-30H56V5H34Z"/>
+  <path fill="#ffd095" d="M-55-28H-42V-15H-55ZM-18-28H-5V-15H-18Z"/>
+ </g>
+ <path fill="var(--near)" d="M0 703Q152 691 298 838L1295 888Q1445 837 1600 722V900H0Z"/>
+</svg>

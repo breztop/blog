@@ -1,0 +1,70 @@
+{{- if lt hugo.Version "0.146.0" }}
+{{- errorf "=> hugo v0.146.0 or greater is required for hugo-PaperMod to build " }}
+{{- end -}}
+
+<!DOCTYPE html>
+{{- $theme := site.Params.defaultTheme | default "auto" }}
+{{- if eq $theme "dark" }}
+<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="dark">
+{{- else if eq $theme "light" }}
+<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="light">
+{{- else }}
+<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="auto">
+{{- end }}
+
+<head>
+    <meta charset="utf-8">
+    <meta name="theme-color" content="#fbfaf5">
+    <style>
+      html { background:#fbfaf5; color-scheme:light }
+      html[data-theme=dark] { background:#102024; color-scheme:dark }
+      @media(prefers-color-scheme:dark){ html[data-theme=auto] { background:#102024; color-scheme:dark } }
+    </style>
+    <script>
+      (() => {
+        const root = document.documentElement
+        let theme = root.dataset.theme
+        try { theme = localStorage.getItem('pref-theme') || theme } catch {}
+        if (theme === 'auto') theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'
+        root.dataset.theme = theme
+        const chrome = document.querySelector('meta[name="theme-color"]')
+        const sync = () => chrome.content = root.dataset.theme === 'dark' ? '#102024' : '#fbfaf5'
+        sync()
+        new MutationObserver(sync).observe(root,{attributeFilter:['data-theme']})
+      })()
+    </script>
+    {{ $ctx := dict "page" . }}
+    {{ if or .IsHome .IsSection (eq .Kind "term") }}
+      {{ $pages := .RegularPages }}
+      {{ if or .IsHome (eq .Section "articles") }}
+        {{ $pages = where (where site.RegularPages "Section" "in" site.Params.mainSections) "Params.archiveonly" "ne" true }}
+      {{ else if .IsSection }}
+        {{ $pages = .RegularPagesRecursive.ByDate.Reverse }}
+      {{ else if eq .Data.Plural "series" }}
+        {{ $pages = partial "chapters.html" . }}
+      {{ end }}
+      {{ if .IsHome }}
+        {{ $ctx = merge $ctx (dict "pager" (.Paginate $pages.ByDate.Reverse 5)) }}
+      {{ else if .IsSection }}
+        {{ $ctx = merge $ctx (dict "pager" (.Paginate $pages.ByDate.Reverse 20)) }}
+      {{ else }}
+        {{ $ctx = merge $ctx (dict "pager" (.Paginate $pages)) }}
+      {{ end }}
+    {{ end }}
+    {{ partial "site-head.html" $ctx }}
+</head>
+
+{{- if (or (ne .Kind `page` ) (eq .Layout `archives`) (eq .Layout `search`)) }}
+<body class="list" id="top">
+{{- else }}
+<body id="top">
+{{- end }}
+    {{ partial "landscape.html" . }}
+    {{ partialCached "header.html" . .Page -}}
+    <main class="main">
+        {{- block "main" . }}{{ end }}
+    </main>
+    {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
+</body>
+
+</html>

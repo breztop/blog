@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{ $zh := eq .Lang "zh" }}
+<h1 class="search-heading">{{ .Title }}</h1>
+<div id="searchbox">
+  <input id="searchInput" autofocus placeholder="{{ if $zh }}搜索文章、专栏与标签…{{ else }}Search articles, series and tags…{{ end }}" aria-label="{{ .Title }}" type="search" autocomplete="off" maxlength="64">
+  <ul id="searchResults" aria-live="polite" aria-label="{{ if $zh }}搜索结果{{ else }}Results{{ end }}"></ul>
+</div>
+<section id="search-picks">
+  <h2>{{ if $zh }}推荐阅读{{ else }}Recommended reading{{ end }}</h2>
+  {{ $posts := where site.RegularPages "Section" "in" site.Params.mainSections }}
+  {{ $choices := slice }}
+  {{ $subjects := slice }}
+  {{ range site.Params.picks }}
+    {{ with site.GetPage . }}
+      {{ if and (in $posts .) (not (in $subjects .Parent.RelPermalink)) }}
+        {{ $choices = $choices | append . }}
+        {{ $subjects = $subjects | append .Parent.RelPermalink }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ range $posts.ByDate.Reverse }}
+    {{ if and (lt (len $choices) 6) (not (in $choices .)) }}{{ $choices = $choices | append . }}{{ end }}
+  {{ end }}
+  {{ range $i, $page := first 6 $choices }}
+    <a href="{{ .RelPermalink }}"><span>{{ printf "%02d" (add $i 1) }}</span><strong>{{ .Title }}</strong><small>{{ .Parent.Title }}</small></a>
+  {{ end }}
+</section>
+{{ end }}

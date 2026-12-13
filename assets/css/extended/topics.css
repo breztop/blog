@@ -1,0 +1,29 @@
+.topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin: 1rem 0 1.5rem;
+}
+.topics .tag-item {
+    padding: .3rem .8rem;
+    border-radius: 1rem;
+    background: var(--code-bg);
+    color: var(--primary);
+    font-size: .9rem;
+}
+.topics .tag-item:hover, .topics .tag-item:focus-visible {
+    text-decoration: underline;
+}
+.home-hero .actions { flex-wrap: wrap; }
+.follow { display:flex; flex-wrap:wrap; gap:10px 18px; margin:16px 0; font-size:14px; color:var(--secondary) }
+.follow button { color:inherit; font:inherit; text-align:left }
+.follow a:hover,.follow button:hover,.home-info a:hover,.post-footer a:hover {text-decoration:underline}
+.follow-card,.profile-rail,.home-info { background:var(--entry); padding:20px; border-radius:14px; margin-bottom:22px }
+.home-info h2,.post-footer h3 {margin:18px 0 10px}
+.home-info p,.post-footer p {margin:8px 0}
+.profile-rail {display:none}
+@media(min-width:1300px){.profile-rail {display:block;position:fixed;top:140px;left:calc(50% + 415px);width:210px}}
+.post-single,.post-content,.post-entry,.home-info {overflow-wrap:anywhere;min-width:0}
+.post-content table,.pagination {display:block;overflow-x:auto}
+.pagination li {display:inline-block;margin:5px}
+.pagination .active {font-weight:bold;text-decoration:underline}

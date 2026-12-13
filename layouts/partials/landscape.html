@@ -1,0 +1,12 @@
+{{- $mode := "full" -}}
+{{- if eq .Layout "archives" }}{{ $mode = "still" }}
+{{- else if and .IsPage (in site.Params.mainSections .Section) }}{{ $mode = "reading" }}
+{{- else if not (or .IsHome (eq .Kind "404") (eq .Data.Plural "series")) }}{{ $mode = "soft" }}{{ end -}}
+<div id="landscape" aria-hidden="true" data-mode="{{ $mode }}">
+  {{ range slice "mist" "coast" "valley" "lake" }}
+    <template data-view="{{ . }}">{{ (resources.Get (printf "scenery/%s.svg" .)).Content | safeHTML }}</template>
+  {{ end }}
+</div>
+<script>{{ (resources.Get "scenery-start.js" | minify).Content | safeJS }}</script>
+{{ $script := resources.Get "landscape.js" | minify | fingerprint }}
+<script defer src="{{ $script.RelPermalink }}"></script>

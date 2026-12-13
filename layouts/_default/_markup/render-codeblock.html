@@ -1,0 +1,9 @@
+{{- $lang := .Type | default "text" -}}
+{{- $block := transform.HighlightCodeBlock . (dict "lineNos" false) -}}
+<div class="source" dir="ltr">
+  <div class="source-bar"><span>{{ $lang }}</span>
+    <button type="button" class="wrap-lines" hidden aria-pressed="false">{{ if eq .Page.Lang "zh" }}换行{{ else }}Wrap{{ end }}</button>
+    <button type="button" class="copy-source" hidden>{{ if eq .Page.Lang "zh" }}复制{{ else }}Copy{{ end }}</button>
+  </div>
+  {{ $block.Wrapped }}
+</div>

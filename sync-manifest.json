@@ -1,0 +1,580 @@
+{
+  "ai-black-box": {
+    "bytes": 40818,
+    "files": {
+      "images/323089b07a9e4a8a.webp": "2a423671731a601bd3fdd998cb4f9d3b956a46b1196a9e513c54643bd09bf809",
+      "index.md": "03e58844b9e33dac29105fe33e14293215a07a65fb73cf687267b2e58062511d"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/ai-black-box",
+    "signature": "7bfdcb1ef14c69e8db929efc002224f044a8c5f3c21caa4d406699c12a9b5f9d"
+  },
+  "ai-first-job": {
+    "bytes": 485836,
+    "files": {
+      "images/a773e5396709f3fe.webp": "8b438ba8349b0ac06a6c4a666da9ab4d5eb6df9ccaf3fd32c20074dc41600b99",
+      "images/ecd3e40b95319fb8.webp": "874c23f75d8ea305471c705fac00a9c787a32fc98ce9c37d7375213af92bc77b",
+      "images/ed5d3bae32de3439.webp": "541c5285fd3bd5d76686b60073c0fbc78f586e0618a8c51a40beb5d2c8ef590d",
+      "index.md": "80b8b86d0f75aca92b09c9662f1adc4cb9e85e4b1d3644a9e1b446f173923bc1"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/ai-first-job",
+    "signature": "dc5fbd5f83686dd645b8334859706808b28d2f57238104f05014b3b0c97f0fdb"
+  },
+  "ai-forgotten-foundations": {
+    "bytes": 316276,
+    "files": {
+      "images/13861220793b2487.webp": "5b9172779463e0c4823ac785b8b5ca742a262f13626452bd380770d0de828a58",
+      "images/c06214eda2f9273f.webp": "30b3488944945ba5d6a071c1edd416b15d5ec032839929645fb6573c7f8cfc18",
+      "index.md": "001aa0eabb5524d55dbe621f918c1e0908400180602fbc4d8c8f0b9fd12795bd"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/ai-forgotten-foundations",
+    "signature": "8c85adb2dd7042b1e54cf94dc031346412722c102167d8f8041b8f55cf9b1b59"
+  },
+  "ai-refund-assistant": {
+    "bytes": 64046,
+    "files": {
+      "images/cb5fe0043976b4d0.webp": "2d7f7d3a338d230a286743b0f14a944eb61ee60334efefe6360d282b3a721e57",
+      "index.md": "bade6bf2d0648e50475d6d3c617c87486decb7b1a3ae755576705b8bf6a7b326"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/ai-refund-assistant",
+    "signature": "23b5bbfec0b6ce4cde676c0ed2f53d3f6afbdda56eee6711532bf9d93cfdc80b"
+  },
+  "ai-skills-worthless": {
+    "bytes": 60880,
+    "files": {
+      "images/e9c443d47296582b.webp": "99e00f4750d981facbfb56b551f97242f9ed9114c022e84242a452caad01deb1",
+      "index.md": "38dce1e76d81d4a3f7bd142e38fc9217f98a3963079a316c32621406bd6de55d"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/ai-skills-worthless",
+    "signature": "0eba52db77a4ad92f057f0e579f48a983c5b51a6dab88c547874ecd95d25b7b2"
+  },
+  "ai-trolley-decision": {
+    "bytes": 186078,
+    "files": {
+      "images/65c42de8fbbfde84.webp": "ae4d989113ae5bd1cba6499aff2f18a57f4f983b1233ca221c72ff8ea286e946",
+      "images/8798c50f5d360f9e.webp": "712ef505fbdd3fee0f216e831877a794db80dcb04551056928efebaf364fe0b8",
+      "index.md": "d0841dbfda932f2332663b77e037923c840774576fd742f1555d4565c50784b1"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/ai-trolley-decision",
+    "signature": "bd020e629e7da08280382f4f1f0931ca64225d1ff7b3ea90aba03d5d4aa811c5"
+  },
+  "bloom-filter": {
+    "bytes": 72453,
+    "files": {
+      "images/122f1f98886f869d.webp": "cc619c596e8dbed363f9536d54dd551eced7ac28ce001f06173dd347ad419c58",
+      "images/5ce66a7242c1ab71.webp": "9d37b371087869972a73e770bc0f42c8147087e10bcf53b595a489b4b10b33e3",
+      "index.md": "04ddac66f72c15d636a9084198ce8a24ff26a7a984ef69c54f2c986464cdd8ed"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "tech/algorithms/bloom-filter",
+    "signature": "c4bf69d15478d1f207f2817c9cea689786b923b207964902a1d3fe118be15a99"
+  },
+  "clienthello-guide": {
+    "bytes": 402214,
+    "files": {
+      "images/3cd611c86548a522.webp": "070ca6f2f8b4ac76d7e8df1c5f7c029830895cd5c0b90c4cead3a4ca2b391033",
+      "images/5e8a7cc8c93d99f9.webp": "9bfb5d85ce55b0f54b8162a6d59217522b0c73f86712a0b70c85f46819d86d21",
+      "images/96b5bb85a829b5f8.webp": "a7588039237a05c41feed8d912b51adb8cef3f90889eb5651d2ebc98e26c76ee",
+      "images/9e33115d53298dfd.webp": "01571b205d7f3c106d6238524f788d17c91fdac56fbb8d7f4b7a1d0982d65688",
+      "index.md": "35e6eac6244b0d69d394f2dc76a5b33a32fe3e804b0abcc3ea0ddc8f501ac699"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "tech/packet-capture/clienthello-guide",
+    "signature": "077c5918a908d7847f7ad7ce212e01e6d58df4806b8bf5086f054f8450eb2816"
+  },
+  "closed-doors-reading-01": {
+    "bytes": 3888,
+    "files": {
+      "index.md": "cc633028d6db5fbaa4f483596e80372c556ccc4f6155bbdd9335e22092eb6eb4"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-01",
+    "signature": "a35b0f6142b26bdcfc111a5df1ab10bade0242568edf9c534ce89107bc909099"
+  },
+  "closed-doors-reading-02": {
+    "bytes": 3163,
+    "files": {
+      "index.md": "bba2cb2249f38e36f930c677da8bb73dcb514c78340fe024dd02f28606909f9d"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-02",
+    "signature": "8b2ef64f26294a4e44e87e8ce242325e2a0e1b9dd90d337d3cfd85951865a1ba"
+  },
+  "closed-doors-reading-03": {
+    "bytes": 4309,
+    "files": {
+      "index.md": "ab87862dd43b148a3784f8fa3d070fbe7409633714d4f141a5b7aba65cc50ccb"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-03",
+    "signature": "bcf1e0cab7e0087222eae6f73283953f2e02e7603c9003f37c178857a2d53e97"
+  },
+  "closed-doors-reading-04": {
+    "bytes": 3428,
+    "files": {
+      "index.md": "ba4cbd867e9fa115028b7a4d0e56d9a9fa148829c1b26f1e22b834a611df81ab"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-04",
+    "signature": "0b67f139263d1756fd9a5049759f62f160e7860effdb40bb6cb3f356b8cf14bf"
+  },
+  "closed-doors-reading-05": {
+    "bytes": 3647,
+    "files": {
+      "index.md": "91c115af74326d94da5eb89f89ba892f7b750a90c0567a57615348da38ff9b06"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-05",
+    "signature": "bd138c257f06d591dfc44cb2ba140f17247d6fe2643c622816e79e993a59c712"
+  },
+  "closed-doors-reading-06": {
+    "bytes": 3043,
+    "files": {
+      "index.md": "0b0792174d6c0a765227ad9cea6bb9dd68c86d1cb6c5a132a32ff9a7ff1b482d"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-06",
+    "signature": "be6b27356cc477fe0b192d85e0345e5a080657667b8e0271224fb0d67779058c"
+  },
+  "closed-doors-reading-07": {
+    "bytes": 2785,
+    "files": {
+      "index.md": "0a3811c9216009be181c105cce3d3f19eab0033bce441d4f3e1694ad57261033"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-07",
+    "signature": "cbddd6e491ad27b23f323493d25114e706e40302a578cf982581480eb32464d2"
+  },
+  "closed-doors-reading-08": {
+    "bytes": 4104,
+    "files": {
+      "index.md": "0f997a976f0a4b23b7b3efc98cd963f7b724f95908a0e3c496028bab68490f25"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-08",
+    "signature": "9ba072fe71e78fc148d775e3d8f3d716237aff8e77e47696124f5b01d62b8933"
+  },
+  "closed-doors-reading-09": {
+    "bytes": 3135,
+    "files": {
+      "index.md": "ea4d7d29e807820dd849321ad7e4881a0bd0a24556a9b0f083481e2e461b489e"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-09",
+    "signature": "966f9d0f84d968e43368b35c087c53fe53188d53952b64c6f0264ff71c682434"
+  },
+  "closed-doors-reading-10": {
+    "bytes": 3654,
+    "files": {
+      "index.md": "b68d1f9639245be936cfa8b308c694e4413b2da1793caf0920a1986e51c74878"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-10",
+    "signature": "08c684ba3143f93ea4ffaf12743a23aaed0bfe14d0244bd4c13b99c2525fb67d"
+  },
+  "closed-doors-reading-11": {
+    "bytes": 2120,
+    "files": {
+      "index.md": "baf452e7596b51f5bec0bbf86e75adcb045dcd66b70492be7496832652ca6ed8"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/reading/closed-doors-reading-11",
+    "signature": "f8a6361d7dbe5e02b0f084e0d83cff299d6928818ee3e49e4a58300893a982f6"
+  },
+  "cloud-domain-interception": {
+    "bytes": 5669,
+    "files": {
+      "index.md": "cefa590025307731bcbc681b6c705af8ac00df9cec2c5dc52df3953ae3e476a3"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-24-cloud-domain-interception/cover.png",
+      "G:/content_creator/wechat/assets/2026-10-24-cloud-domain-interception/http-notice.png"
+    ],
+    "overrides": {},
+    "route": "tech/network/cloud-domain-interception",
+    "signature": "2a8eea159cccadfacfe1129087e1f56651f7a1a5bf1664fe4aaab4f61c44b03d"
+  },
+  "cpp-class-templates": {
+    "bytes": 14320,
+    "files": {
+      "index.md": "3f5ce083ee37524bbcf97aaddf317cf28ab33a2508d7df1cf2b12f45ba2031cf"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-13-cpp-class-templates-cover.png",
+      "assets/2026-10-13-cpp-class-templates-deduction.png",
+      "assets/2026-10-13-cpp-class-templates-containers.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-class-templates",
+    "signature": "4a6fe3694169d5998278f977ea1179aca8caa8882b6e539ceda1b078a367043e"
+  },
+  "cpp-concepts": {
+    "bytes": 7728,
+    "files": {
+      "index.md": "04b7766af5cdfd20e6f9682f5a95456c46e21f3d1c44c7d19aea3baf3787fe49"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-24-cpp-concepts/cover.png",
+      "G:/content_creator/wechat/assets/2026-10-24-cpp-concepts/type-check.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-concepts",
+    "signature": "f15e57489b6a9c8eebdbc28d449c0c7035a8bde79f8062d78aee30c58319c260"
+  },
+  "cpp-dependent-names": {
+    "bytes": 6383,
+    "files": {
+      "index.md": "dffa090241838b773851931b6302833b33bd40f8ad7d50c252dcccc963a419b3"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-dependent-names-cover.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-dependent-names-diagram-01.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-dependent-names-diagram-02.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-dependent-names",
+    "signature": "3a641e53f0f9714fd336b76b0c2f60eb7c60d7587aeeb2467d219d2a9a42bd9e"
+  },
+  "cpp-exit": {
+    "bytes": 96193,
+    "files": {
+      "images/09a15ac4b9932cab.webp": "ae622289d2d49dcfe085f1382b5e4743bf7b7c6cd8f5e8aff4478d2787bd42d2",
+      "images/2bbf028adbe266c0.webp": "03cb3bb20edcad2c1f7ab677be638acf0c82a819d7f5ffd4567cae2ffe94320d",
+      "index.md": "0f1532e15f094032c053b988db08bfb0163d0fb40766560294506a28673f3e61"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "tech/cpp/cpp-exit",
+    "signature": "851b9b1cc09fa934e31506d82cc3f9d0ff3f4f163db9b4d4f4a77db2e57b0f41"
+  },
+  "cpp-fold-expressions": {
+    "bytes": 5767,
+    "files": {
+      "index.md": "bd22a48e98fff96ffdb28e2a72c492687b79e49a96dfed08b14635e7ac76e08e"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-fold-expressions-cover.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-fold-expressions-diagram-01.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-fold-expressions-diagram-02.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-fold-expressions",
+    "signature": "9525530da8e7c0e603cee6f86d97eedd52e8cff09a9dc29cf5c46b85f6dec058"
+  },
+  "cpp-function-templates": {
+    "bytes": 14395,
+    "files": {
+      "index.md": "0605f0c2947371e6ae2e5a65b3733f460dd0786952a5ca2436230c0d4ff02e9f"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-12-cpp-function-templates-cover.png",
+      "assets/2026-10-12-cpp-function-templates-instantiation.png",
+      "assets/2026-10-12-cpp-function-templates-forwarding.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-function-templates",
+    "signature": "d2ecf341eded3e840a57f5ea8d643e68901ac0ab4f7aa3ebf8dcbb2d37388b3e"
+  },
+  "cpp-sfinae": {
+    "bytes": 10533,
+    "files": {
+      "index.md": "7a39d9fd8348944ab52f7d9124f8775ee0853c39325259a156210ec7abf7627c"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-23-cpp-sfinae/cover.png",
+      "G:/content_creator/wechat/assets/2026-10-23-cpp-sfinae/diagram-01.png",
+      "G:/content_creator/wechat/assets/2026-10-23-cpp-sfinae/diagram-02.png",
+      "G:/content_creator/wechat/assets/2026-10-23-cpp-sfinae/diagram-03.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-sfinae",
+    "signature": "4fcb7cddd77f61bf7262f285793764db7c72866d544a93a3c09d7b97792d8b73"
+  },
+  "cpp-specialization-part-01": {
+    "bytes": 4622,
+    "files": {
+      "index.md": "b4376430a49b326538e62acc6b68832547a90486982c92c7cbe02fb239512a5f"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-01-cover.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-01-diagram-01.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-01-diagram-02.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-specialization-part-01",
+    "signature": "9f536225a806027a82783ee801e6c258cdc820d5a9c7f2f357bb6b9ad6cf84b3"
+  },
+  "cpp-specialization-part-02": {
+    "bytes": 4705,
+    "files": {
+      "index.md": "b2ab7f3fdb1b7305f7a987ef6eada6311519479426a586ce4e1e97983a098543"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-02-cover.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-02-diagram-01.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-02-diagram-02.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-specialization-part-02",
+    "signature": "421f1aad8b5a408f153e6543e794b0ad1b84960f408a3baa8d2bebf8bb370728"
+  },
+  "cpp-specialization-part-03": {
+    "bytes": 4333,
+    "files": {
+      "index.md": "c89d00f9d339fe4ab1c3dd4974e7e52e478aea47a1e09e80814c002df12f011e"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-03-cover.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-03-diagram-01.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-03-diagram-02.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-specialization-part-03",
+    "signature": "e174069a71ebf915cd8347b02b6653cf12ec4a06c0c0c16e0c8b5a78a1a4411b"
+  },
+  "cpp-specialization-part-04": {
+    "bytes": 5098,
+    "files": {
+      "index.md": "76a0550421e564b56561ea24f7adaa9e3c64b0fa4a8a2eb5a8ba6155f5cfd550"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-04-cover.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-04-diagram-01.png",
+      "G:/content_creator/wechat/assets/2026-10-17-cpp-specialization-part-04-diagram-02.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-specialization-part-04",
+    "signature": "fb75b0459c42229c1943cbc993c59e49929bb98837f8a4d52d16cdfdf73278c9"
+  },
+  "cpp-variable-templates": {
+    "bytes": 9646,
+    "files": {
+      "index.md": "1a4e6880239fc6c030ee675ed5355da5ba94df59901e563ed635de0aa2476185"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-13-cpp-variable-templates-cover.png",
+      "assets/2026-10-13-cpp-variable-templates-values.png",
+      "assets/2026-10-13-cpp-variable-templates-traits.png"
+    ],
+    "overrides": {},
+    "route": "tech/cpp/cpp-variable-templates",
+    "signature": "253b58e6341e18a6847edf3f7603f060b51c69103adea55668912a716db8869e"
+  },
+  "dig-dns-guide": {
+    "bytes": 87277,
+    "files": {
+      "images/3e7ec9c4654d58db.webp": "4410997fe623742d77151b91abdc1a0e62155c18154ba96612424f35a5397492",
+      "images/4c3d832e08f30242.webp": "b1ef528fa02e6dec18ea924e31bef5bc1912edae26021fb78aa39d81ceb638ea",
+      "index.md": "c8fcad071be0fc22e3d99c9c0671c9a318485ae0049068788d4f8ef62796296f"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "tech/packet-capture/dig-dns-guide",
+    "signature": "b46ca28b02da6e04426d38eafcbad84016762f2a6af524f6ad6e9dc84b3701ce"
+  },
+  "eight-bits-of-trust": {
+    "bytes": 172570,
+    "files": {
+      "images/1d333475a6ca189c.webp": "1daa370d585192ae32554cba965ee57b45440306569e2ef01920fc9e6fe6fe63",
+      "images/413c35993e749a00.webp": "1ef3c785df5b408a621e975c87db3f99982acb2bb3208f10da083a78926e0bcc",
+      "index.md": "c8f017bd43df23849e305ee6edcef10f853bbbec8ea560b864671e8050f6b29c"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "tech/network/eight-bits-of-trust",
+    "signature": "f825abf356c6daf63b300b110a7228d19158b388c6a60e071f20375942f5e57d"
+  },
+  "family-ai": {
+    "bytes": 254979,
+    "files": {
+      "images/43d0116952af38f9.webp": "135f58cd831e777f3769b85796e617d5c6a0155bc659025f21712d2dc50614dd",
+      "images/a22868aee9f01027.webp": "03966b94c5c64e62dd8b452f50f298928638097c046eb420811ab6b77cf01c1b",
+      "images/eefafee88a8f3269.webp": "96a5d4c154c6d9aa412d7b951917fee4a977420a095ff1aaf3470b092dbac637",
+      "index.md": "6871b01acf01d24d71d1e4a8d4d2a45fc138271957631578e4c1111508fa2a1e"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/family-ai",
+    "signature": "915258c597df110dc7bddd07e563b0d3d4aad4aebeea52c196b48ae042d132ee"
+  },
+  "family-ai-expanded": {
+    "bytes": 557689,
+    "files": {
+      "images/240123f25d7d24bf.webp": "16e5ec7e521a2b6925758a0fcadd2f88190eda244b589b13ec0d6e2b54e82d0e",
+      "images/43d0116952af38f9.webp": "135f58cd831e777f3769b85796e617d5c6a0155bc659025f21712d2dc50614dd",
+      "images/bfff6bcf90b425ae.webp": "b17586150d21810acf2c7666c88df2000a93adba10bd3b03be5c606653cfed26",
+      "index.md": "8b520b218071befb67abaf691c1812bdd8500c8732b3a3c9963ec2219ed3623a"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/family-ai-expanded",
+    "signature": "1912d56c09eba7d28d7e5776cb41ccac95b6e3753da8a880828f76517ac2c323"
+  },
+  "godot-sovereign-tower": {
+    "bytes": 558478,
+    "files": {
+      "LICENSE-source.txt": "78e17f1b68c003b5d11be955b905730dd1c0cd1f7951f24fda9305a06ff07a04",
+      "images/1aff7e595ef3f54e.webp": "b03fd24df23c9ab61b735c7c3c041031b9f5810314044e925cf644a03c0156b7",
+      "images/8b40e355479d410d.webp": "cde855e7e0fb5658d2512768a2b5af4f96e0e1869f1c3e85c4540724aa0b16cf",
+      "images/bed7ee20f72787b9.webp": "791113f441957c301f709b8eba4036f81dbbfef97c20acc7f2330076df4941a7",
+      "images/cbfa483e01e55b97.webp": "01a6ffb3ae7428ba724d73474abdf4fc1714cba2bdf8273c07725f24bc9f8dee",
+      "images/d7882494f3176070.webp": "deec4e0f8ded7ac71ca78b5f4ed8c06ce48fafe60fa7e02b8dfc82d031161ff8",
+      "images/f7eb5be8455cdf55.webp": "316a37125cf02f4a77d90566834fec65aa81aa6c6bb05daea566826cc4a346c2",
+      "index.md": "76bd14e72d6ddc32205f395c8d46947f68dc6df7704ebc6e69ee8d9504cb97a5"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "creation/godot/godot-sovereign-tower",
+    "signature": "de15253f19d93be685f50c5d692923f9d8bb4c170198f0020572631a3f852b64"
+  },
+  "https-filing-block": {
+    "bytes": 67905,
+    "files": {
+      "images/58f36ef14c3323d5.webp": "b3beb3bad2b7efb1a7b613fb160d0f8bd25683bcc4987da6765741b81055123c",
+      "images/e3998ce4a526c56b.webp": "4d3a0ce633d4b6c96a26940f28a20a88479d514048a60e6441ef4e3891b380b1",
+      "index.md": "48b34c8d10215760b01d39a4b1d665e3ec73715684c0782e36b06681cbd48e6d"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "tech/packet-capture/https-filing-block",
+    "signature": "f0681f7c34d1be17696a4a91641dba14774c64d3c20364c00279f92ae9cdd469"
+  },
+  "israeli-ad-spyware": {
+    "bytes": 59471,
+    "files": {
+      "images/6372dbdbed17267f.webp": "7d19ad7e8134b1ce7a9b2bbc34bd546511e966503b8f9d1f27484e0e9c739bd5",
+      "index.md": "42fd8bd84c25b3ea011f62fe6b15fa2e8dc293690605f8b5ed962f09eefa0a74"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "discovery/news/israeli-ad-spyware",
+    "signature": "7946616828d8b41bf2edf4140ef3eb264b75cd9f012014fad422e25814878386"
+  },
+  "japan-social-change": {
+    "bytes": 420735,
+    "files": {
+      "images/8d7bb1f448fcfd27.webp": "0989c77f7178134b8d625d4a9a0a74d0db4f3627f9728db369a8d0bd428161dd",
+      "images/fd989d8ccb201da4.webp": "ee37e6726192db8aea6fe10573d117cecf61f947425127426ce6bdfa0a668c43",
+      "index.md": "49e40bbc568daa3d1a618175c4489e62de6185ea8ceebb18faea35c0704b8776"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/japan-social-change",
+    "signature": "d19b478475e8d720357e7ff583817dbdc8e217c1514a7427a09c459c26de3e3d"
+  },
+  "nvidia-stock": {
+    "bytes": 378458,
+    "files": {
+      "images/1912eecf9c6648d2.webp": "11e0c35686b0b6eb4fde228798a216fc9b05b6a969173a0805e45c32472f6982",
+      "images/f4314d75c0438992.webp": "7f430d1e291d79d4ea8ff8c3e38b6a8431e9e318f20ff17c4ab23082fc8db4de",
+      "index.md": "34e1b0e235308099dc5e70f006591eec857ea7e3d46f79a739b8b53d9f55e3cc"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "discovery/translations/nvidia-stock",
+    "signature": "fd5c3232627dffe1eb708c0846fe795a8b03318541c8db0a5123cdc86c382c74"
+  },
+  "php2shell": {
+    "bytes": 377257,
+    "files": {
+      "images/1201dbd3db1b09f1.webp": "d2589ddb2474f96c27f51b55cc35f4d8f5c65c6b4132653fcdc440a9be8ac007",
+      "images/29009bc59060428e.webp": "6a4e18e977106afff970fa5eb5a52d429fc61960b5c5768ed3054eb42dd60476",
+      "images/7afabe1632ccc1ea.webp": "1ff4a57e57019ab8fb6612ce7a31f9bf02b8fdc7aba3cc9db044417cf498e405",
+      "images/ef717cd5051cf053.webp": "f2822a071cdc7f127e6301d1a0b9677374c500900fb49c4aef57542536429e8a",
+      "index.md": "5e6722e34e5bad46bfc027010fee8b422e094d1bc064df789c8e4c177ac362d8"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "discovery/news/php2shell",
+    "signature": "e855f7cf27389fcaa1d3c5b953276e17218ac4739d6394356ced724965682490"
+  },
+  "plotshot-devlog-01": {
+    "bytes": 6038,
+    "files": {
+      "index.md": "6493c511f1c7033fafcb10a591f494fde44780aff5cd88dc248946b3b92547d4"
+    },
+    "missing": [
+      "G:/content_creator/wechat/assets/2026-10-18-plotshot-devlog-01/截图/01_主页.png",
+      "G:/content_creator/wechat/assets/2026-10-18-plotshot-devlog-01/截图/02_三维解谜演示.png",
+      "G:/content_creator/wechat/assets/2026-10-18-plotshot-devlog-01/截图/03_前哨塔防.png",
+      "G:/content_creator/wechat/assets/2026-10-18-plotshot-devlog-01/截图/04_设备操作.png",
+      "G:/content_creator/wechat/assets/2026-10-18-plotshot-devlog-01/截图/05_关卡编辑器.png"
+    ],
+    "overrides": {},
+    "route": "creation/godot/plotshot-devlog-01",
+    "signature": "5c62a604d3849128cf33bd02d0d797429f472f44c6f0dae490592b48307853da"
+  },
+  "rscode": {
+    "bytes": 421685,
+    "files": {
+      "images/757bbcb8e5de4045.webp": "f07a67c4b196ec4731c253b503496fc760c43503d91197482c1f8c6da20d1f7d",
+      "images/b3547fb8388c14f1.webp": "fa8bccc9e991dd61f9a3f66af79afdde7e05e952efd5dd922f13dc81eff8090d",
+      "index.md": "35651bf474045c8e430bfb7d41694ba5a30a4fad8df7306f13dfb470a973fedf"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "ai/rscode",
+    "signature": "8c4f95f5528884a4d237a79e65b9d2f1c0e290044db7092fd2e4ad8f6a3fb3f7"
+  },
+  "solo-company": {
+    "bytes": 510154,
+    "files": {
+      "images/879d06079e0cf28b.webp": "5ff9c26918545b1b9053b335a48ef26bff5d2be02b3bc3872dbb038220bd9930",
+      "images/8e8f596a12202b9c.webp": "22cf04a0362748160b16790a22883038072bdb5cee60e14f9d916b1778aa7dac",
+      "images/d228ac5c5a58b464.webp": "722703ea140a8bf889d474ad6274860c0ec6b6843c7472545bef4d088909a2a3",
+      "index.md": "67185329e78faab1845bb42b8bb3e22c74753385ef731464ac430d9ee74ca81f"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/solo-company",
+    "signature": "3b32b04d3bc3f4adf0916abebb7adec4924b0531e0c842ef3065500347d2022f"
+  },
+  "thinking-as-a-hobby": {
+    "bytes": 229851,
+    "files": {
+      "images/22305b96b285e973.webp": "baa5b3969db5224d8a8a08768c7296c8235d10c96aef005f9a94d3f47df5583b",
+      "images/b67e54a96ba14fde.webp": "daeb7facb59fc0030824919f49e368a0ad3f326ffe588bd7c468f0c799dd473a",
+      "index.md": "d50a28358885527e2ffbc1e09f7afc849412d2622c3ff2e91af794c2f753dfb9"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "thought/thinking-as-a-hobby",
+    "signature": "8352b5643bf1dee3909b76a7452240f901be48b6ec6494c5d8f8b3d8a199aafd"
+  },
+  "voyager-one-light-day": {
+    "bytes": 215421,
+    "files": {
+      "images/0b79d4982fdd061f.webp": "2642a24331899a1237022e456aa0b882bf48f16c9da79414105c0048a2dd960c",
+      "images/ec6cce079a7507c7.webp": "e39818ed9c613c591e651a46f053929eef7ce37d0f080ae270069bdd18b1944a",
+      "index.md": "55d09b20a9c1812bc2ca37cf8e74ac31bcc6d18d27405678fa482556f4073925"
+    },
+    "missing": [],
+    "overrides": {},
+    "route": "discovery/news/voyager-one-light-day",
+    "signature": "97f5d647711ab78ff4681df60c67603083b9faded6b1a3546394489277d75846"
+  }
+}

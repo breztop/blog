@@ -1,0 +1,23 @@
+<aside class="wing author-wing" id="author-wing">
+  <h2>微风中的快乐</h2>
+  <p>{{ i18n "bioShort" }}</p>
+  <a href="/{{ site.Language.Lang }}/about/">{{ i18n "aboutLink" }} →</a>
+  <div class="counters"><a href="/{{ site.Language.Lang }}/articles/"><b>{{ .count }}</b>{{ i18n "navArticles" }}</a><a href="/{{ site.Language.Lang }}/series/"><b>{{ len site.Taxonomies.series }}</b>{{ i18n "navSeries" }}</a></div>
+  <h3>{{ i18n "projectsHeading" }}</h3>
+  <a href="/{{ site.Language.Lang }}/creation/godot/plotshot-devlog-01/">{{ i18n "plotshotLink" }}</a>
+  <a href="{{ site.Params.profile }}">{{ i18n "playgroundName" }} ↗</a>
+  <h3>{{ i18n "findMe" }}</h3>
+  <a href="{{ site.Params.github }}">GitHub ↗</a>
+  <a href="{{ site.Params.bilibili }}">{{ i18n "videoSite" }} ↗</a>
+  <button data-name="{{ site.Title }}">{{ i18n "copyWechatName" }}</button>
+</aside>
+<aside class="wing reading-wing" id="reading-wing">
+  {{ with .other }}<h2>{{ i18n "suggestedReading" }}</h2>
+  {{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+  <h3>{{ i18n "ongoingSeries" }}</h3>
+  {{ range site.Taxonomies.series.ByCount }}<a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} · {{ .Count }}</a>{{ end }}
+  {{ $routes := apply (where (where site.RegularPages "Section" "in" site.Params.mainSections) "Params.archiveonly" "ne" true) "partial" "route.html" "." }}
+  {{ $index := resources.FromString (printf "journal/%s/routes.json" site.Language.Lang) (jsonify $routes) | fingerprint }}
+  <button data-index="{{ $index.RelPermalink }}" id="random" hidden>{{ i18n "randomStory" }} ↗</button>
+  <a id="resume" hidden></a>
+</aside>

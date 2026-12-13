@@ -1,0 +1,7 @@
+{{- $result := slice -}}
+{{- range site.Params.mainSections -}}
+  {{- with site.GetPage . -}}
+    {{- if .RegularPagesRecursive -}}{{- $result = $result | append . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}

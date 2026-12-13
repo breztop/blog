@@ -1,0 +1,13 @@
+{{ $posts := (where site.RegularPages "Section" "in" site.Params.mainSections).ByDate }}
+{{ $zh := eq .Lang "zh" }}
+{{ with .GetTerms "series" }}{{ $posts = (partial "chapters.html" (index . 0)) }}{{ end }}
+{{ if in $posts . }}
+<nav class="neighbors" aria-label="{{ if $zh }}相邻文章{{ else }}Adjacent articles{{ end }}">
+{{ with $posts.Next . }}
+<a rel="prev" href="{{ .RelPermalink }}"><span>←　{{ if $zh }}上一篇{{ else }}Previous{{ end }}</span><strong>{{ .Title }}</strong><small>{{ .Parent.Title }}　·　{{ .ReadingTime }} {{ if $zh }}分钟{{ else }}min{{ end }}</small></a>
+{{ end }}
+{{ with $posts.Prev . }}
+<a rel="next" href="{{ .RelPermalink }}"><span>{{ if $zh }}下一篇{{ else }}Next{{ end }}　→</span><strong>{{ .Title }}</strong><small>{{ .Parent.Title }}　·　{{ .ReadingTime }} {{ if $zh }}分钟{{ else }}min{{ end }}</small></a>
+{{ end }}
+</nav>
+{{ end }}

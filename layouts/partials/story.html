@@ -1,0 +1,32 @@
+{{- $photo := .photo -}}
+{{- $lead := .lead -}}
+{{- with .page -}}
+{{- $excerpt := .Plain | strings.TrimSpace | truncate 380 | plainify -}}
+{{- $file := resources.FromString (printf "journal/%s/%s.txt" .Lang .File.UniqueID) $excerpt | fingerprint -}}
+<article class="story{{ if $lead }} lead{{ end }}">
+  {{ if $photo }}
+  <a class="cover-art" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
+    {{ $image := false }}
+    {{ with .Params.cover.image }}{{ $image = $.page.Resources.GetMatch . }}{{ end }}
+    {{ if $image }}
+      {{ $large := $image.Fit "920x640 webp q83" }}
+      {{ $small := $image.Fit "480x360 webp q80" }}
+      <img src="{{ $large.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $large.RelPermalink }} {{ $large.Width }}w" sizes="(max-width: 720px) 90vw, 480px" width="{{ $large.Width }}" height="{{ $large.Height }}" alt="{{ .Params.cover.alt | default .Title }}" {{ if $lead }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}>
+    {{ else }}
+      <svg viewBox="0 0 400 220" aria-hidden="true"><circle cx="280" cy="74" r="42" fill="#ecc478"/><path fill="#81beae" d="M0 192L91 60L218 181L345 95L400 150V220H0Z"/><path fill="#448e80" d="M0 160Q80 114 188 170T400 136V220H0Z"/></svg>
+    {{ end }}
+  </a>
+  {{ end }}
+  <div class="story-copy">
+    <div class="dateline">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+      <a href="{{ .FirstSection.RelPermalink }}">{{ .FirstSection.Title }}</a>
+      {{ range .GetTerms "series" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+      <span>{{ .ReadingTime }} {{ i18n "minutesShort" }}</span>
+      <button data-preview="{{ $file.RelPermalink }}" aria-haspopup="dialog" aria-label="{{ i18n "storyPreview" }} · {{ .Title }}" hidden>{{ i18n "storyPreview" }}</button>
+    </div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p>{{ or .Description .Summary | plainify | truncate 95 }}</p>
+  </div>
+</article>
+{{ end }}

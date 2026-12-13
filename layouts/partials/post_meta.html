@@ -14,13 +14,15 @@
 
 {{- if not (.Param "hideAuthor") -}}
 {{- with (partial "author.html" .) }}
+{{- if and $.IsPage (eq (plainify .) site.Params.author) }}
+{{- $scratch.Add "meta" (slice (printf "<a class='by' href='/%s/about/'>%s</a>" $.Lang .)) }}
+{{- else }}
 {{- $scratch.Add "meta" (slice (printf "<span>%s</span>" .)) }}
 {{- end }}
 {{- end }}
-
-{{- /* View count placeholder */ -}}
-{{- $scratch.Add "meta" (slice (printf "<span class='goatcounter-count' data-goatcounter-path='%s'>...</span>" .RelPermalink)) }}
+{{- end }}
 
 {{- with ($scratch.Get "meta") }}
 {{- delimit . "&nbsp;·&nbsp;" | safeHTML -}}
 {{- end -}}
+<span class="goatcounter-count" data-goatcounter-path="{{ .RelPermalink }}"></span>

@@ -1,0 +1,14 @@
+<section class="author-strip" aria-label="{{ i18n "followHeading" }}">
+  <div class="signature">
+    <img src="/favicon.svg" width="34" height="34" alt="">
+    <div><strong>{{ site.Title }}</strong> <small>{{ i18n "brandLine" }}</small>
+      <p>{{ i18n "wechatNote" }}{{ with .Params.wechat_url }}<a href="{{ . }}">{{ i18n "wechatPost" }} ↗</a>{{ end }}</p>
+    </div>
+  </div>
+  <nav aria-label="{{ i18n "authorLinks" }}">
+    <a href="{{ site.Params.profile }}" rel="me"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-7v-7h-4v7H3Z"/></svg>{{ i18n "personalSite" }}</a>
+    <a href="/{{ site.Language.Lang }}/about/"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>{{ i18n "navAbout" }}</a>
+    <a href="{{ site.Params.bilibili }}" rel="me"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="15" rx="4"/><path d="M7 2l4 4m6-4-4 4M8 12v3m8-3v3"/></svg>{{ i18n "videoSite" }}</a>
+    <button type="button" data-name="{{ site.Title }}"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5V3H3v13h2"/></svg><span data-label aria-live="polite">{{ i18n "copyWechat" }}</span></button>
+  </nav>
+</section>

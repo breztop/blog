@@ -1,0 +1,5 @@
+{{ $chapters := .RegularPages.ByDate }}
+  {{ if eq (len (where $chapters "Params.series_no" "gt" 0)) (len $chapters) }}
+    {{ $chapters = sort $chapters "Params.series_no" "asc" }}
+  {{ end }}
+{{ return $chapters }}

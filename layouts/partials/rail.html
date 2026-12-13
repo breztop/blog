@@ -1,0 +1,16 @@
+{{ with site.Params.promotion }}{{ if and .enabled (eq site.Language.Lang "zh") }}
+{{ range $i, $item := slice . .side }}
+{{ with $item }}{{ if and .url .title }}
+<aside class="rail rail-{{ $i }}">
+<svg viewBox="0 0 184 66" aria-hidden="true">
+<circle cx="130" cy="22" r="13" fill="currentColor" opacity=".19"/>
+<path d="M0 59Q32 18 86 45T184 30V66H0Z" fill="currentColor" opacity=".12"/>
+<path d="M0 49Q52 73 110 47T184 54V66H0Z" fill="currentColor" opacity=".17"/>
+<path class="breeze" d="M14 22h58q10 0 7-7t-10 1M33 29h37" stroke="currentColor" fill="none"/>
+</svg>
+<small>{{ if .sponsored }}赞助广告{{ else }}作品推荐{{ end }}</small>
+<a href="{{ .url }}" {{ if .sponsored }}rel="sponsored noopener"{{ end }}>{{ .title }} ↗</a>
+</aside>
+{{ end }}{{ end }}
+{{ end }}
+{{ end }}{{ end }}

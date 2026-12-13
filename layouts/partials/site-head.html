@@ -1,0 +1,33 @@
+{{- $head := partial "head.html" .page -}}
+{{- /* The root background and browser chrome are initialized before the stylesheet. */ -}}
+{{- $head = replaceRE `<meta (charset="utf-8"|name="theme-color"[^>]*)>` "" $head -}}
+{{- if eq .page.Kind "404" -}}
+  {{- $head = replace $head "content=\"index, follow\"" "content=\"noindex, follow\"" -}}
+{{- end -}}
+{{- if .page.IsHome -}}
+  {{- $title := partial "brand-title.html" .page -}}
+  {{- $head = replace $head (printf "<title>%s</title>" site.Title) (printf "<title>%s</title>" $title) -}}
+  {{- range slice "og:title" "twitter:title" -}}
+    {{- $head = replace $head (printf `"%s" content="%s"` . site.Title) (printf `"%s" content="%s"` . $title) -}}
+  {{- end -}}
+{{- end -}}
+{{- if and .pager (gt .pager.PageNumber 1) -}}
+  {{- $url := .pager.URL | absURL -}}
+  {{- $head = replace $head (printf "href=\"%s\"" (.page.Permalink | htmlEscape | replaceRE "[+]" "&#43;")) (printf "href=\"%s\"" $url) -}}
+  {{- $head = replace $head (printf "content=\"%s\"" (.page.Permalink | htmlEscape | replaceRE "[+]" "&#43;")) (printf "content=\"%s\"" $url) -}}
+{{- end -}}
+{{- /* Translations share the original bundle's cover resource. */ -}}
+{{- with .page.Params.cover.image -}}
+  {{- $src := . -}}
+  {{- with $.page.Resources.GetMatch $src -}}
+    {{- $head = replace $head (printf "%s%s" $.page.Permalink $src) .Permalink -}}
+  {{- end -}}
+{{- end -}}
+{{- /* The secondary deployment shares the primary site's search and social identity. */ -}}
+{{- if eq (urls.Parse site.BaseURL).Host "gblog.brez.top" -}}
+  {{- $head = replace $head site.BaseURL "https://blog.brez.top/" -}}
+{{- end -}}
+{{- if and .page.IsSection (ne .page.Section "articles") (not .page.RegularPagesRecursive) -}}
+  {{- $head = replace $head "content=\"index, follow\"" "content=\"noindex, follow\"" -}}
+{{- end -}}
+{{- $head | safeHTML -}}

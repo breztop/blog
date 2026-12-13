@@ -1,0 +1,87 @@
+.visually-hidden{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+body:has(#peek[open]){overflow:hidden}
+#peek{width:min(92vw,610px);max-height:82dvh;padding:clamp(22px,4vw,40px);background:var(--entry);color:var(--primary);cursor:auto;border-radius:22px;overscroll-behavior:contain}
+#peek[open]{animation:arrive .24s ease-out}
+#peek::backdrop{background:#09292485;backdrop-filter:blur(4px)}
+#peek form{text-align:right}
+#peek button,#peek a{font:500 15px system-ui;color:var(--accent);cursor:pointer}
+#peek h2{font-size:clamp(21px,3vw,26px);line-height:1.45;margin:14px 0}
+#peek p{font-size:16px;color:var(--content);line-height:1.95;white-space:pre-line;margin-bottom:24px}
+/* Landscape stays behind the paper, including when a wing is folded. */
+.main:has(.edition){max-width:none;padding:0 20px 64px;animation:none}
+.edition{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(60vw,960px)) minmax(0,1fr);column-gap:24px;max-width:1520px;margin:auto;align-items:start}
+.journal{grid-column:2;grid-row:2/5;padding:0 clamp(22px,2.5vw,44px);border-radius:21px;background:var(--theme);box-shadow:0 15px 70px #203d3512;min-width:0}
+.wing-controls:not([hidden]){grid-column:2;display:flex;gap:18px;justify-content:space-between;align-items:center;padding:0 10px 12px}
+.wing-controls button{font:500 13px system-ui;color:var(--secondary);padding:6px;cursor:pointer}
+.wing-controls [aria-expanded=true]{color:var(--accent)}
+.wing-controls button[aria-controls]:after{content:" ＋"}
+.wing-controls button[aria-expanded=true]:after{content:" −"}
+.wing{grid-row:2;min-width:0;padding:24px 20px;border-radius:18px;background:color-mix(in srgb,var(--theme) 88%,transparent);font:14px/1.7 system-ui;}
+.author-wing{grid-column:1;position:sticky;top:22px}
+.reading-wing{grid-column:3}
+.wing h2{font-size:18px;margin-bottom:12px}
+.wing h3{font-size:15px;border-top:1px solid var(--border);padding-top:16px;margin:18px 0 6px}
+.wing p{color:var(--secondary)}
+.wing a:not([hidden]),.wing button:not([hidden]){display:block;padding:5px 0;font:inherit;color:var(--accent);cursor:pointer;text-align:left}
+.wing a:hover,.wing button:hover{text-decoration:underline}
+.counters{display:flex;gap:26px;margin-top:12px}
+.counters b{display:block;font:600 24px/1.3 Georgia,serif;color:var(--primary)}
+.edition .notice{grid-column:3;grid-row:3;margin:18px 0;align-self:start}
+.edition:has(#reading-wing[hidden]) .notice{display:none}
+.edition{grid-template-rows:auto auto auto 1fr}
+.journal section{padding:30px 0}
+.journal section+section{border-top:2px solid var(--primary);content-visibility:auto;contain-intrinsic-size:auto 600px}
+.journal .explore{contain-intrinsic-size:auto 160px}
+.stream-title{font-size:21px;margin:0 0 24px}
+#stories{display:grid;grid-template-columns:1.28fr 1fr;gap:0 28px}
+.story{min-width:0}
+.story-copy{min-width:0;align-self:center}
+.cover-art{display:block;overflow:hidden;aspect-ratio:1.62;border-radius:13px;background:var(--wash)}
+.cover-art img,.cover-art svg{width:100%;height:100%;object-fit:contain;display:block;transition:transform .55s}
+.cover-art:hover img{transform:scale(1.02)}
+.dateline{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;font-size:13px}
+.dateline button{margin-left:auto;font:inherit;color:var(--accent);cursor:pointer}
+.story h3{font-size:18px;line-height:1.5;margin:6px 0}
+.story p{font-size:15px;line-height:1.75;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.story.lead{grid-row:span 4}
+.lead .story-copy{padding-top:20px}
+.lead h3{font:700 clamp(24px,2vw,30px)/1.45 "Songti SC","Noto Serif CJK SC",serif;margin:12px 0}
+.stream .story:not(.lead){padding:14px 0;border-bottom:1px solid var(--border)}
+.stream .story:nth-child(2){padding-top:0}
+.stream .story:last-child{border:0}
+.stream .story:not(.lead) p,.stream .story:not(.lead) h3{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.stream .story:not(.lead) p{font-size:14px;-webkit-line-clamp:1}
+.more{display:flex;gap:24px;justify-content:center;margin-top:20px}
+.more a,#random{color:var(--accent);font-size:14px;cursor:pointer}
+.spread .story{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.spread .story:nth-child(even) .cover-art{order:2}
+.spread .story+.story{margin-top:36px}
+.spread h3{font-size:22px;margin:10px 0}
+@media(max-width:1279px){
+ .edition{display:flex;flex-direction:column;max-width:960px;align-items:stretch}
+ .edition .journal{order:2}
+ .wing-controls:not([hidden]){justify-content:center;order:0}
+ #focus-mode{display:none}
+ .wing{position:static;margin-bottom:12px;order:1}
+ .edition .notice{order:3;align-self:center}
+ .edition:has(#reading-wing[hidden]) .notice{display:flex}
+}
+@media(max-width:720px){
+ .main:has(.edition){padding:0 12px 32px}
+ .journal{padding:0 18px}
+ .journal section{padding:22px 0}
+ .stream-title{font-size:19px;margin-bottom:14px}
+ #stories,.spread .story{display:block}
+ .story.lead{padding-bottom:20px;border-bottom:1px solid var(--border)}
+ .stream .story:nth-child(2){padding-top:16px}
+ .spread .cover-art{margin-bottom:15px}
+ .spread h3{font-size:20px}
+ .edition .notice{order:-1;align-self:stretch;margin:4px 0 10px}
+}
+.edition [hidden]{display:none!important}
+/* Reserve the switch row before the module starts. Keep the mobile wings
+   after the stories if scripting is unavailable. */
+.edition .wing-controls[hidden]{display:flex!important;visibility:hidden;height:42px;grid-column:2}
+@media(max-width:1279px){
+ .wing-controls[hidden]~.wing{order:4}
+}

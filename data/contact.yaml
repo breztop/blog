@@ -1,8 +1,8 @@
 # 可按实际联系方式替换以下示例数据。
 - name: Email
   icon: email
-  url: mailto:hello@brez.top
-  display: hello@brez.top
+  url: mailto:breztop@qq.com
+  display: breztop@qq.com
   description: 适合反馈链接错误、内容问题或合作沟通。
   color: "#ea4335"
 

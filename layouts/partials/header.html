@@ -1,0 +1,29 @@
+{{ $zh := eq .Lang "zh" }}
+<header class="sky">
+  <a class="brand" href="{{ site.Home.RelPermalink }}">
+    <svg width="48" height="36" viewBox="0 0 56 42" aria-hidden="true">
+      <g class="air" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6">
+        <path d="M1 17h19c10 0 10-12 3-12q-5 0-5 5M4 23h20M10 29h9q9 0 6 7"/>
+      </g>
+      <g class="sprig"><path fill="currentColor" d="M23 32Q20 11 53 7Q53 36 23 32"/>
+      <path d="M19 36Q34 22 45 16" fill="none" stroke="var(--theme)" stroke-width="2"/></g>
+    </svg>{{ site.Title }}
+  </a>
+  <nav aria-label="{{ i18n "mainNav" }}">
+    {{ $current := .RelPermalink }}
+    {{ if and .IsSection (in (partial "subjects.html" .) .) }}{{ $current = "articles/" | relLangURL }}{{ end }}
+    {{ range slice (slice "" "navHome") (slice "articles/" "navArticles") (slice "series/" "navSeries") (slice "about/" "navAbout") }}
+      {{ $href := index . 0 | relLangURL }}
+      <a href="{{ $href }}" {{ if eq $current $href }}aria-current="page"{{ end }}>{{ i18n (index . 1) }}</a>
+    {{ end }}
+  </nav>
+  {{ $search := cond $zh "搜索" "Search" }}
+  <a class="look" href="/{{ .Lang }}/search/" title="{{ $search }}" aria-label="{{ $search }}"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg></a>
+  <div class="utilities">
+    <button id="theme-toggle" aria-label="{{ i18n "themeToggle" }}" title="{{ i18n "themeToggle" }}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 1 0 18Z"/></svg></button>
+    {{ $other := cond $zh "en" "zh" }}
+    {{ $url := printf "/%s/" $other }}
+    {{ range .Translations }}{{ if eq .Lang $other }}{{ $url = .RelPermalink }}{{ end }}{{ end }}
+    <a href="{{ $url }}" lang="{{ $other }}">{{ if $zh }}EN{{ else }}中{{ end }}</a>
+  </div>
+</header>

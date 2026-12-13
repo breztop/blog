@@ -1,0 +1,53 @@
+/* Keep one scroll container. Counters never enter the copied text. */
+.post-content :not(pre)>code{
+  font: .87em/1.5 ui-monospace,monospace;
+  color:var(--accent);background:var(--wash);border-radius:5px;
+  margin:0;padding:.1em .32em;overflow-wrap:anywhere
+}
+.source{
+  --ink:#213d44;--paper:#f4f7f6;--rule:#d7e3e0;--muted:#536d70;
+  --keyword:#7141ad;--string:#09624c;--number:#a2431c;--function:#005d98;
+  margin:1.65em 0;border:1px solid var(--rule);border-radius:13px;
+  background:var(--paper);color:var(--ink);overflow:hidden;max-width:100%;
+  font:14px/1.78 ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font-variant-ligatures:none;letter-spacing:normal;text-align:left
+}
+[data-theme=dark] .source{
+  --ink:#e1edec;--paper:#101c20;--rule:#31464b;--muted:#9bb6bc;
+  --keyword:#d5b4ff;--string:#94e5bd;--number:#ffc18f;--function:#8ad2ff
+}
+.source-bar{
+  display:flex;align-items:center;gap:6px;padding:7px 12px 7px 18px;
+  background:var(--entry);border-bottom:1px solid var(--rule);
+  font:500 13px/1.6 system-ui;color:var(--muted)
+}
+.source-bar span{margin-right:auto;font-family:monospace;text-transform:uppercase;letter-spacing:.06em}
+.source-bar button[hidden]{display:none}
+.source-bar button{font:inherit;color:inherit;padding:4px 9px;border-radius:6px;cursor:pointer}
+.source-bar button:hover,.source-bar button[aria-pressed=true]{background:var(--wash);color:var(--accent)}
+.post-content .source .highlight,.post-content .source pre,.post-content .source pre code{
+  display:block;margin:0;padding:0;max-width:100%;border:0;border-radius:0;
+  background:transparent!important;color:inherit;font:inherit;overflow:visible;
+  white-space:pre;word-break:normal;overflow-wrap:normal;tab-size:4
+}
+.post-content .source pre{overflow:auto;overscroll-behavior-x:contain;padding:16px 0}
+.post-content .source pre code{width:max-content;min-width:100%;max-width:none;counter-reset:row}
+.post-content .source pre:not(.chroma) code{padding:0 18px}
+.source .chroma .line{display:flex;min-height:1lh;align-items:baseline;counter-increment:row;padding-right:18px}
+.source .chroma .line:before{
+  content:counter(row);flex:none;text-align:right;color:var(--muted);
+  width:3.5em;padding-right:1em;margin-right:1.15em;border-right:1px solid var(--rule);
+  user-select:none;font-size:.88em
+}
+.post-content .source.wrapped pre code{width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+.source.wrapped .cl{min-width:0}
+.source .chroma .line .cl span{color:var(--ink);background:transparent;font-weight:400}
+.source .chroma .line .cl :is(.k,.kc,.kd,.kn,.kp,.kr,.kt,.nt,.ow,.cp){color:var(--keyword)}
+.source .chroma .line .cl :is(.s,.sa,.sb,.sc,.sd,.s1,.s2,.sh,.si,.sx,.sr,.se,.ss,.dl){color:var(--string)}
+.source .chroma .line .cl :is(.m,.mb,.mf,.mh,.mi,.mo,.il,.na){color:var(--number)}
+.source .chroma .line .cl :is(.nf,.nc,.nb,.nd,.fm,.nv,.no){color:var(--function)}
+.source .chroma .line .cl :is(.c,.c1,.cm,.cs,.ch){color:var(--muted);font-style:italic}
+@media(max-width:600px){
+ .source{font-size:13px}
+ .source .chroma .line:before{width:2.7em;padding-right:.6em;margin-right:.75em}
+}

@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="library">
+  <h1>{{ .Title }}</h1>
+  {{ range partial "subjects.html" . }}
+    {{ $section := .Section }}
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <ul class="terms-tags">
+      {{ range $.Data.Terms.ByCount }}
+        {{ if where .Pages "Section" $section }}
+          <li><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <sup>{{ .Count }}</sup></a></li>
+        {{ end }}
+      {{ end }}
+    </ul>
+  {{ end }}
+</section>
+{{ end }}

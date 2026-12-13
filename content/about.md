@@ -1,47 +1,23 @@
 ---
-title: "关于我"
-description: "了解博客作者 breeze 的故事与背景"
+title: "关于我与合作"
+description: "我是微风中的快乐（breeze），关注技术与未来。这里有我的技术文章、独立游戏、开源项目和联系方式。"
 date: 2026-03-09
-draft: false
-type: "page"
-layout: "single"
+type: page
+layout: about
 ---
 
-## 你好 👋
+## 我想知道，按下回车之后发生了什么
 
-我是 **breeze**，一名热爱技术与自动化的开发者。
+在浏览器里输入地址，按一下回车，网页就出现了。学网络的时候，我总觉得这几秒钟过得太快。把它放慢，能看到[域名是怎么找到地址的](/zh/tech/packet-capture/dig-dns-guide/)，还能读到[浏览器发给服务器的第一封信](/zh/tech/packet-capture/clienthello-guide/)。
 
-## 关于这个博客
+我喜欢把这样的过程写下来。写 [C++ 模板](/zh/tech/cpp/)时，我会把例子缩到只剩几个函数，让你改一个参数，就能看到编译器做了什么选择。要是读到一半你也想开个编辑器试试，那正是我写这些文章的乐趣。
 
-这个博客是我分享技术笔记、项目经验和个人思考的地方。主要内容包括：
+## 有些问题，要做成游戏才知道答案
 
-- **技术教程** - Web 开发、自动化工具、编程技巧
-- **项目记录** - 个人项目的开发过程与心得
-- **生活随笔** - 技术之外的思考与感悟
+能不能让玩家刚刚解开的谜题，变成下一场战斗的防线？我用 Godot 做的 [Plotshot](/zh/creation/godot/plotshot-devlog-01/) 就从这个问题开始。转动机关，让光穿过关卡，点亮水晶。等前哨需要防守时，那束光还有别的用处。
 
-## 技术栈
+做关卡时，我自己也常常想退一步，换个方向再试。于是游戏里有了撤销、重开和提示。后来我又做了本地编辑器，想看看同一组机关还能摆出多少种解法。
 
-我主要使用以下技术进行开发：
+## 写代码之外
 
-- **前端**: HTML, CSS, JavaScript, Vue.js, React
-- **后端**: Python, Go, Node.js
-- **工具**: Git, Docker, Linux, Hugo
-- **其他**: 自动化脚本、CI/CD、DevOps
-
-## 联系方式
-
-如果你有任何问题、建议或合作意向，欢迎通过以下方式联系我：
-
-- 📧 Email: hello@brez.top
-- 💻 GitHub: [github.com/breztop](https://github.com/breztop)
-- 🐦 X: [@brez_top](https://x.com/brez_top)
-
-## 其他站点
-
-- [brez.top](https://brez.top) - 个人主页与导航
-- [projects.brez.top](https://projects.brez.top) - 项目展示
-- [download.brez.top](https://download.brez.top) - 资源下载
-
----
-
-感谢你的访问，希望我的文章能对你有所帮助！ 🎉
+我也会写一些暂时没想明白的事。比如，[当 AI 接手入门任务，新人去哪里积累经验？](/zh/ai/ai-first-job/) 偶尔我会把编程放到一旁，读读历史，写几篇[思想录](/zh/thought/)。

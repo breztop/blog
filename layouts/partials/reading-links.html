@@ -1,0 +1,59 @@
+{{ $zh := eq .Lang "zh" }}
+{{ with .GetTerms "tags" }}
+  <nav class="topic-chips" aria-label="{{ if $zh }}文章标签{{ else }}Tags{{ end }}">
+    {{ range . }}
+      {{ $label := .LinkTitle }}
+      <a href="{{ .RelPermalink }}" rel="tag"><span aria-hidden="true">#</span>{{ $label }}</a>
+    {{ end }}
+  </nav>
+{{ end }}
+
+{{ range .GetTerms "series" }}
+  {{ $chapters := partial "chapters.html" . }}
+  {{ $position := 0 }}
+  {{ range $i, $chapter := $chapters }}
+    {{ if eq $chapter.RelPermalink $.RelPermalink }}{{ $position = add $i 1 }}{{ end }}
+  {{ end }}
+  {{ if $position }}
+  <details class="chapters">
+    <summary>
+      <span><small>{{ if $zh }}系列目录{{ else }}Contents{{ end }}</small><strong>{{ .Title }}</strong></span>
+      <span class="chapter-count">{{ $position }} / {{ len $chapters }}</span>
+      <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+    </summary>
+    <ol>
+      {{ range $i, $chapter := $chapters }}
+      <li>
+        {{ if eq $chapter.RelPermalink $.RelPermalink }}
+          <span aria-current="page">{{ .Title }} <small>{{ if $zh }}当前{{ else }}Current{{ end }}</small></span>
+        {{ else }}
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ol>
+  </details>
+  {{ end }}
+{{ end }}
+
+{{ $posts := (where site.RegularPages "Section" "in" site.Params.mainSections).ByDate }}
+{{ with .GetTerms "series" }}{{ $posts = partial "chapters.html" (index . 0) }}{{ end }}
+{{ $reading := site.RegularPages.Related . }}
+{{ if and (.Param "ShowPostNavLinks") (in $posts .) }}
+  {{ with $posts.Next . }}{{ $reading = where $reading "RelPermalink" "ne" .RelPermalink }}{{ end }}
+  {{ with $posts.Prev . }}{{ $reading = where $reading "RelPermalink" "ne" .RelPermalink }}{{ end }}
+{{ end }}
+{{ with first 3 $reading }}
+<section class="also-read">
+  <h2>{{ if $zh }}推荐阅读{{ else }}Related reading{{ end }}</h2>
+  <ol>
+  {{ range . }}
+    <li><a href="{{ .RelPermalink }}">
+      <strong>{{ .Title }}</strong>
+      <small>{{ .Date.Format "2006.01.02" }}　·　{{ .ReadingTime }} {{ if $zh }}分钟{{ else }}min{{ end }}</small>
+      <span aria-hidden="true">→</span>
+    </a></li>
+  {{ end }}
+  </ol>
+</section>
+{{ end }}

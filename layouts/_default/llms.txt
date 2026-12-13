@@ -1,0 +1,15 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+- [{{ if eq site.Language.Lang "zh" }}作者与合作{{ else }}Author profile (Chinese){{ end }}](https://blog.brez.top/zh/about/)
+- [{{ if eq site.Language.Lang "zh" }}B 站{{ else }}Bilibili{{ end }} · {{ site.Title }}]({{ site.Params.bilibili }})
+- {{ if eq site.Language.Lang "zh" }}微信公众号：{{ else }}WeChat Official Account: {{ end }}{{ site.Title }}
+{{ range (where site.RegularPages "Section" "in" site.Params.mainSections).GroupBy "Section" }}
+## {{ with site.GetPage .Key }}{{ .Title }}{{ else }}{{ .Key }}{{ end }}
+{{ range .Pages.ByDate.Reverse -}}
+{{ if not (or .Params.searchHidden .Params.robotsNoIndex .Sitemap.Disable) -}}
+- [{{ .Title | plainify }}](https://blog.brez.top{{ .RelPermalink }}) · [Markdown](https://blog.brez.top{{ .RelPermalink }}index.md) — {{ partial "author.html" . | plainify }}{{ with .Description }}: {{ . | plainify | replaceRE "\\s+" " " }}{{ end }}
+{{ end -}}
+{{ end -}}
+{{ end }}

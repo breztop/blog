@@ -1,3 +1,5 @@
-{{- /* Head custom content area start */ -}}
+{{- if and .IsPage (in site.Params.mainSections .Section) (eq (partial "author.html" . | plainify) site.Params.author) }}
+<link rel="author" href="{{ "about/" | absLangURL }}">
+{{- end }}
 <script data-goatcounter="https://stats.brez.top/count" async src="//stats.brez.top/count.js"></script>
 {{- /* Head custom content area end */ -}}

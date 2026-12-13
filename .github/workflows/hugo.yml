@@ -19,13 +19,19 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.172.2'
 
       - name: Build for GitHub
         run: hugo --minify --baseURL "https://blog.brez.top" -d ./public_github
 
       - name: Build for Server
-        run: hugo --minify --baseURL "https://gblog.brez.top" -d ./public_server
+        run: |
+          hugo --minify --baseURL "https://gblog.brez.top" -d ./public_server
+          # Keep mirror sitemaps consistent with canonical URLs and robots.txt.
+          cp public_github/sitemap.xml public_server/
+          for lang in zh en; do
+            cp "public_github/$lang/sitemap.xml" "public_server/$lang/"
+          done
 
       - name: Deploy to GitHub
         uses: peaceiris/actions-gh-pages@v3

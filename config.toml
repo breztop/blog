@@ -1,198 +1,98 @@
-baseURL = 'https://breztop.github.io/'  # 请根据您的实际部署地址修改
-title = "breeze's blog"
-theme = 'PaperMod'
+baseURL = "https://blog.brez.top/"
+title = "微风中的快乐"
+theme = "PaperMod"
+defaultContentLanguage = "zh"
+defaultContentLanguageInSubdir = true
+hasCJKLanguage = true
+enableRobotsTXT = true
 
-defaultContentLanguage = "zh"  # 设置默认语言为中文
-defaultContentLanguageInSubdir = true  # 在子目录中包含语言代码
-
-[languages]
-  [languages.zh]  # 中文配置
-    languageName = "中文"
-    weight = 1
-    title = "breeze 的博客"
-    [languages.zh.menu]
-      [[languages.zh.menu.main]]
-        identifier = "home"
-        name = "首页"
-        url = "/"
-        weight = 1
-      [[languages.zh.menu.main]]
-        identifier = "posts"
-        name = "分享"
-        url = "/posts/"
-        weight = 10
-      [[languages.zh.menu.main]]
-        identifier = "tech"
-        name = "技术"
-        url = "/tech/"
-        weight = 30
-      [[languages.zh.menu.main]]
-        identifier = "life"
-        name = "生活"
-        url = "/life/"
-        weight = 20
-      [[languages.zh.menu.main]]
-        parent = "tech"
-        identifier = "cpp"
-        name = "C++"
-        url = "/tech/cpp/"
-        weight = 1
-      [[languages.zh.menu.main]]
-        parent = "tech"
-        identifier = "golang"
-        name = "Golang"
-        url = "/tech/golang/"
-        weight = 2
-      [[languages.zh.menu.main]]
-        parent = "tech"
-        identifier = "rust"
-        name = "Rust"
-        url = "/tech/rust/"
-        weight = 3
-      [[languages.zh.menu.main]]
-        parent = "tech"
-        identifier = "godot"
-        name = "Godot"
-        url = "/tech/godot/"
-        weight = 4
-      [[languages.zh.menu.main]]
-        parent = "tech"
-        identifier = "thought"
-        name = "想法"
-        url = "/tech/thought/"
-        weight = 5
-      [[languages.zh.menu.main]]
-        identifier = "tags"
-        name = "标签"
-        url = "/tags/"
-        weight = 40
-      [[languages.zh.menu.main]]
-        identifier = "about"
-        name = "关于"
-        url = "/about/"
-        weight = 50
-
-  [languages.en]  # 英文配置
-    languageName = "English"
-    weight = 2
-    title = "breeze's blog"
-    [languages.en.menu]
-      [[languages.en.menu.main]]
-        identifier = "home"
-        name = "Home"
-        url = "/"
-        weight = 1
-      [[languages.en.menu.main]]
-        identifier = "posts"
-        name = "Share"
-        url = "/posts/"
-        weight = 10
-      [[languages.en.menu.main]]
-        identifier = "life"
-        name = "Life"
-        url = "/life/"
-        weight = 20
-      [[languages.en.menu.main]]
-        identifier = "tech"
-        name = "Tech"
-        url = "/tech/"
-        weight = 30
-      [[languages.en.menu.main]]
-        parent = "tech"
-        identifier = "cpp"
-        name = "C++"
-        url = "/tech/cpp/"
-        weight = 1
-      [[languages.en.menu.main]]
-        parent = "tech"
-        identifier = "golang"
-        name = "Golang"
-        url = "/tech/golang/"
-        weight = 2
-      [[languages.en.menu.main]]
-        parent = "tech"
-        identifier = "rust"
-        name = "Rust"
-        url = "/tech/rust/"
-        weight = 3
-      [[languages.en.menu.main]]
-        parent = "tech"
-        identifier = "godot"
-        name = "Godot"
-        url = "/tech/godot/"
-        weight = 4
-      [[languages.en.menu.main]]
-        parent = "tech"
-        identifier = "thought"
-        name = "Thoughts"
-        url = "/tech/thought/"
-        weight = 5
-      [[languages.en.menu.main]]
-        identifier = "tags"
-        name = "Tags"
-        url = "/tags/"
-        weight = 40
-      [[languages.en.menu.main]]
-        identifier = "about"
-        name = "About"
-        url = "/about/"
-        weight = 50
+[languages.zh]
+  languageName = "中文"
+  weight = 1
+[languages.en]
+  languageName = "English"
+  weight = 2
+[languages.en.params]
+  description = "Technology and the future with 微风中的快乐 (breeze). Essays on AI, network protocols, software engineering and independent games."
 
 [params]
-  title = "breeze's blog"
-  description = "breeze's blog"
-  author = "breeze"
+picks = ["tech/packet-capture/clienthello-guide","tech/algorithms/bloom-filter","ai/ai-first-job","tech/cpp/cpp-exit","creation/godot/plotshot-devlog-01","ai/ai-black-box","tech/packet-capture/dig-dns-guide","tech/cpp/cpp-fold-expressions"]
+ShowFullTextinRSS = false
+showToc = true
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+DateFormat = "2006-01-02"
+bilibili = "https://space.bilibili.com/630698674"
+profile = "https://brez.top/"
+  author = "微风中的快乐"
+  description = "微风中的快乐（breeze）关注技术与未来，分享 AI 实践、网络协议、软件工程和独立游戏开发记录。"
+  keywords = ["微风中的快乐", "breeze", "AI", "网络抓包", "协议分析", "编程", "思想录"]
+  mainSections = ["tech", "ai", "creation", "thought", "discovery"]
   defaultTheme = "auto"
-  mainSections = ["posts", "tech", "life"]
   ShowReadingTime = true
-  ShowShareButtons = true
+  ShowShareButtons = false
   ShowCodeCopyButtons = true
-  bio = "一名开发与自动化的工程师，致力于构建优雅、高效的解决方案。"
-  keywords = ["web开发", "自动化", "博客", "技术分享"]
+  github = "https://github.com/breztop"
 
-  enableAds = true
+[params.label]
+  icon = "/favicon.svg"
+  iconHeight = 30
+
+[params.schema]
+  alternateName = "breeze"
+  sameAs = ["https://space.bilibili.com/630698674", "https://github.com/breztop", "https://brez.top"]
 
   [params.assets]
     favicon = "/favicon.svg"
     favicon16x16 = "/favicon.svg"
     favicon32x32 = "/favicon.svg"
     apple_touch_icon = "/favicon.svg"
-  
-  [params.ads]
-    showOnHome = true
-    showOnPosts = true
-    showOnPages = true
-    showOnList = true
-    position = "multiple"
-  
-  [params.homeInfoParams]
-    title = "欢迎来到我的博客"
-    content = "这里是个人博客，分享技术、生活和思考"
-    
-    AlignSocialIconsTo = "left"
-  
-  # 站点地图配置
-  [params.sitemap]
-    changefreq = "weekly"
-    priority = 0.5
-    enabled = true
-    disableKinds = ["RSS", "404"]
-    
-  [params.sitemap.page]
-    home = { changefreq = "daily", priority = 1.0 }
-    posts = { changefreq = "monthly", priority = 0.8 }
-    tags = { changefreq = "weekly", priority = 0.3 }
 
-[author]
-  name = "breeze"
+    safari_pinned_tab = "/favicon.svg"
 
-[socialIcons]
-  [socialIcons.github]
-    name = "GitHub"
-    url = "https://github.com/breztop"
 
 [markup]
   [markup.highlight]
     noClasses = false
     style = "monokai" # or any style, PaperMod uses its own classes if noClasses is false
-    lineNos = true
+    lineNos = false
+
+[outputs]
+page = ["HTML","markdown"]
+home = ["HTML", "RSS", "JSON", "llms"]
+[outputFormats.llms]
+mediaType = "text/plain"
+baseName = "llms"
+isPlainText = true
+[taxonomies]
+tag = "tags"
+category = "categories"
+series = "series"
+[params.promotion]
+enabled = true
+sponsored = false
+title = "好吃小镇 · 逛逛我的美食街"
+titleEn = "Snack Town · Explore the food street"
+url = "https://brez.top/snack-town/"
+
+[[cascade]]
+  [cascade.target]
+    path = "/discovery/open-source/daily-digest-*"
+  [cascade.build]
+    list = "never"
+  [cascade.params]
+    archiveOnly = true
+    robotsNoIndex = true
+
+[[cascade]]
+  [cascade.target]
+    path = "/tech/hugo_using"
+  [cascade.params]
+    archiveOnly = true
+    robotsNoIndex = true
+
+[params.promotion.side]
+title = "作品集 · 看看我在做什么"
+titleEn = "Portfolio · See what I’m building"
+url = "https://brez.top/project-show/"
+sponsored = false

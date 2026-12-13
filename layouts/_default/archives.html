@@ -1,0 +1,19 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ $pages := where site.RegularPages "Section" "in" site.Params.mainSections }}
+{{ if eq .Lang "zh" }}
+  {{ range readDir "content/discovery/open-source" }}
+    {{ if or (eq .Name "hello-world.md") (strings.HasPrefix .Name "daily-digest-") }}
+      {{ with site.GetPage (printf "/discovery/open-source/%s" .Name) }}
+        {{ if .Params.archiveOnly }}{{ $pages = $pages | append . }}{{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $zh := eq .Lang "zh" }}
+{{ range $pages.ByDate.Reverse.GroupByDate (cond $zh "2006 年 01 月" "January 2006") }}
+<section class="shelf"><h2>{{ .Key }} <small>{{ len .Pages }}{{ if $zh }} 篇{{ end }}</small></h2>
+{{ range .Pages }}<a href="{{ .RelPermalink }}"><time>{{ .Date.Format "01.02" }}</time>{{ .Title }}</a>{{ end }}
+</section>
+{{ end }}
+{{ end }}

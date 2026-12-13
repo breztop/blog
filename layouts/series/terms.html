@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{ $zh := eq .Lang "zh" }}
+{{ $topics := partial "subjects.html" . }}
+{{ $posts := where site.RegularPages "Section" "in" site.Params.mainSections }}
+<section class="atlas">
+<h1>{{ if $zh }}专栏{{ else }}Series{{ end }}</h1>
+{{ if $zh }}<p>从网络里的一串字节，到游戏里的一束光。这里收着我写的 {{ len $posts }} 篇文章，分布在 {{ len $topics }} 个栏目里。</p>
+{{ else }}<p>From bytes on the wire to beams of light in a game. Explore {{ len $posts }} articles across {{ len $topics }} sections.</p>{{ end }}
+<h2>{{ if $zh }}连续阅读{{ else }}Read in order{{ end }}</h2>
+<div class="cycles">
+{{ range .Data.Terms.ByCount }}
+<a href="{{ .Page.RelPermalink }}"><small>{{ .Count }} {{ if $zh }}篇 · 系列{{ else }}articles{{ end }}</small>
+<h3>{{ .Page.Title }} ↗</h3>
+<p>{{ with index (partial "chapters.html" .Page) 0 }}{{ if $zh }}第一篇{{ else }}Start here{{ end }} · {{ .Title }}{{ end }}</p></a>
+{{ end }}
+</div>
+<h2>{{ if $zh }}文章分区{{ else }}Sections{{ end }}</h2>
+<div class="fields">
+{{ range $topics }}
+{{ $pages := .RegularPagesRecursive.ByDate.Reverse }}
+<a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong>
+<small>{{ len $pages }} {{ if $zh }}篇{{ else }}articles{{ end }}</small>
+<span style="--ratio:{{ div (float (len $pages)) (len $posts) }}"></span>
+<p>{{ (index $pages 0).Title }}</p></a>
+{{ end }}
+</div>
+</section>
+{{ end }}

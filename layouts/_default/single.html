@@ -1,473 +1,66 @@
-<!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}" dir="{{ .Language.LanguageDirection | default "auto" }}">
+{{- define "main" }}
 
-<head>
-    {{- partial "head.html" . -}}
-    {{- block "head" . -}}{{ end }}
+<progress {{ if .Params.archiveOnly }}data-archived{{ end }} id="reading" max="1" value="0"></progress>
+<article class="post-single">
+  {{ partial "advertising.html" . }}
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    {{ partial "article-labels.html" . }}
+    {{ if .Params.machineTranslated }}<small>Machine translation from Chinese. {{ range .Translations }}<a href="{{ .RelPermalink }}">Read the original</a>{{ end }}</small>{{ end }}
+    <h1 class="post-title entry-hint-parent">
+      {{ .Title }}
+      {{- if .Draft }}
+      <span class="entry-hint" title="Draft">
+        <svg xmlns="http://www.w3.org/2000/svg" height="35" viewBox="0 -960 960 960" fill="currentColor">
+          <path
+            d="M160-410v-60h300v60H160Zm0-165v-60h470v60H160Zm0-165v-60h470v60H160Zm360 580v-123l221-220q9-9 20-13t22-4q12 0 23 4.5t20 13.5l37 37q9 9 13 20t4 22q0 11-4.5 22.5T862.09-380L643-160H520Zm300-263-37-37 37 37ZM580-220h38l121-122-18-19-19-18-122 121v38Zm141-141-19-18 37 37-18-19Z" />
+        </svg>
+      </span>
+      {{- end }}
+    </h1>
+    {{- if .Description }}
+    <div class="post-description">
+      {{ .Description }}
+    </div>
+    {{- end }}
+    {{- if not (.Param "hideMeta") }}
+    <div class="post-meta">
+      {{- partial "post_meta.html" . -}}
+      {{ if not (where .Translations "Params.archiveonly" true) }}{{ partial "translation_list.html" . }}{{ end }}
+      {{- partial "edit_post.html" . -}}
+      {{- partial "post_canonical.html" . -}}
+    </div>
+    {{- end }}
+  </header>
+  {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
+  {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
+  {{- if (.Param "ShowToc") }}
+  {{- partial "toc.html" . }}
+  {{- end }}
 
-    <style>
-        /* ========== 文章布局 ========== */
-        .article-wrapper {
-            display: grid;
-            grid-template-columns: 1fr 300px;
-            gap: 2.5rem;
-            margin: 2rem 0;
-        }
+  {{- if .Content }}
+  <div class="post-content">
+    {{- if not (.Param "disableAnchoredHeadings") }}
+    {{- partial "anchored_headings.html" .Content -}}
+    {{- else }}{{ .Content }}{{ end }}
+  </div>
+  {{- end }}
 
-        /* 关键：防止网格项被宽代码块撑开 */
-        .article-wrapper > * {
-            min-width: 0;
-        }
+  <hr class="article-end">
+  <footer class="post-footer">
+    <button id="copy-url">{{ if eq .Lang "zh" }}复制文章链接{{ else }}Copy link{{ end }}</button>
+    {{ with .OutputFormats.Get "markdown" }} · <a href="{{ .RelPermalink }}">Markdown</a>{{ end }}
+    {{ range .Params.related_links }}<p><a href="{{ .url }}">{{ .title }} ↗</a></p>{{ end }}
+    {{ partial "follow.html" . }}
+    {{ partial "reading-links.html" . }}
+    {{- if (.Param "ShowPostNavLinks") }}
+    {{- partial "post_nav_links.html" . }}
+    {{- end }}
+  </footer>
 
-        @media (max-width: 1024px) {
-            .article-wrapper {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-        }
+  {{- if (.Param "comments") }}
+  {{- partial "comments.html" . }}
+  {{- end }}
+</article>
 
-        /* ========== 文章头部 ========== */
-        .article-header {
-            margin-bottom: 2.5rem;
-            padding-bottom: 2rem;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .article-title {
-            font-size: clamp(1.8rem, 4vw, 2.6rem);
-            font-weight: 800;
-            margin: 0 0 1.2rem;
-            line-height: 1.25;
-            color: var(--primary);
-        }
-
-        .article-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1.25rem;
-            font-size: 0.9rem;
-            color: var(--secondary);
-            margin-bottom: 1.5rem;
-        }
-
-        .article-meta span {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-        }
-
-        .article-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.6rem;
-        }
-
-        .article-tag {
-            display: inline-block;
-            padding: 0.3rem 0.8rem;
-            background: var(--tertiary);
-            border-radius: 6px;
-            font-size: 0.8rem;
-            text-decoration: none;
-            color: var(--primary);
-            transition: all 0.2s ease;
-        }
-
-        .article-tag:hover {
-            background: var(--primary);
-            color: var(--theme);
-            transform: translateY(-1px);
-        }
-
-        /* ========== 封面图片 ========== */
-        .article-cover {
-            margin: 0 0 3rem;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-        }
-
-        .article-cover img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        .cover-caption {
-            padding: 0.8rem 1.2rem;
-            background: var(--entry);
-            font-size: 0.85rem;
-            color: var(--secondary);
-            text-align: center;
-            font-style: italic;
-        }
-
-        /* ========== 文章内容渲染改进 ========== */
-        .article-content {
-            line-height: 1.8;
-            font-size: 1.1rem;
-            color: var(--content);
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-
-        /* 标题间距与样式 - 增加上下空隙 */
-        .article-content h2,
-        .article-content h3,
-        .article-content h4 {
-            margin: 3.5rem 0 1.5rem; /* 增加上边距 */
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .article-content h2 { 
-            font-size: 1.8rem; 
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 0.8rem;
-        }
-        .article-content h3 { font-size: 1.5rem; }
-        .article-content h4 { font-size: 1.2rem; }
-
-        .article-content p {
-            margin: 1.5rem 0;
-        }
-
-        /* 表格样式优化 - 增强边框可见度 */
-        .article-content table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 2rem 0;
-        }
-
-        .article-content table th,
-        .article-content table td {
-            padding: 12px;
-            border: 1px solid var(--border);
-            text-align: left;
-        }
-
-        .article-content table th {
-            background: var(--tertiary);
-            font-weight: 700;
-        }
-
-        /* 针对深色模式增强表格线 */
-        [data-theme="dark"] .article-content table th,
-        [data-theme="dark"] .article-content table td {
-            border-color: rgba(117, 185, 222, 0.2);
-        }
-        
-        [data-theme="dark"] .article-content table th {
-            background: rgba(117, 185, 222, 0.1);
-        }
-
-        /* 代码块优化 */
-        .article-content code {
-            background: var(--code-bg);
-            padding: 0.2rem 0.4rem;
-            border-radius: 4px;
-            font-size: 0.9em;
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        }
-
-        .article-content pre {
-            margin: 1.5rem 0;
-            padding: 1rem;
-            border-radius: 8px;
-            overflow-x: auto; /* 关键：仅在代码块内滚动 */
-            background: var(--code-block-bg) !important;
-            max-width: 100%;
-            position: relative;
-        }
-
-        .article-content pre code {
-            background: transparent;
-            padding: 0;
-            display: block;
-            line-height: 1.5;
-            font-size: 0.9rem;
-            white-space: pre; /* 保持原样，通过 overflow-x 控制 */
-        }
-
-        .article-content blockquote {
-            border-left: 4px solid var(--primary);
-            padding: 0.5rem 1.5rem;
-            margin: 2rem 0;
-            background: var(--entry);
-            color: var(--secondary);
-            border-radius: 0 8px 8px 0;
-        }
-
-        .article-content img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px;
-            margin: 1.5rem auto;
-            display: block;
-        }
-
-        /* ========== 侧边栏及广告位缩小 ========== */
-        .article-sidebar {
-            position: sticky;
-            top: 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-        }
-
-        .sidebar-ad {
-            background: var(--entry);
-            border-radius: 12px;
-            padding: 1.2rem;
-            border: 1px solid var(--border);
-            transition: box-shadow 0.3s ease;
-        }
-
-        .sidebar-ad:hover {
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-        }
-
-        .sidebar-ad-label {
-            font-size: 0.75rem;
-            color: var(--secondary);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 1rem;
-            font-weight: 600;
-            display: block;
-            text-align: center;
-        }
-
-        .sidebar-ad-list {
-            display: flex;
-            flex-direction: column;
-            gap: 0.8rem;
-        }
-
-        .sidebar-ad-item {
-            display: block;
-            padding: 0.8rem;
-            background: var(--tertiary);
-            border-radius: 8px;
-            text-decoration: none;
-            color: var(--content);
-            transition: all 0.2s ease;
-            border: 1px solid transparent;
-        }
-
-        .sidebar-ad-item:hover {
-            border-color: var(--primary);
-            transform: translateY(-2px);
-            background: var(--entry);
-        }
-
-        .sidebar-ad-item-title {
-            font-size: 0.9rem;
-            font-weight: 700;
-            margin: 0 0 0.3rem;
-        }
-
-        .sidebar-ad-item-desc {
-            font-size: 0.75rem;
-            color: var(--secondary);
-            margin: 0;
-            line-height: 1.4;
-        }
-
-        /* 目录样式 */
-        .toc-sidebar {
-            background: var(--entry);
-            border-radius: 12px;
-            padding: 1.2rem;
-            border: 1px solid var(--border);
-        }
-
-        .toc-title {
-            font-size: 1rem;
-            font-weight: 700;
-            margin: 0 0 1rem;
-            color: var(--primary);
-        }
-
-        .toc-list {
-            font-size: 0.85rem;
-        }
-
-        .toc-list ul {
-            list-style: none;
-            padding-left: 1rem;
-            margin: 0.5rem 0;
-        }
-
-        .toc-list a {
-            color: var(--secondary);
-            text-decoration: none;
-        }
-
-        .toc-list a:hover {
-            color: var(--primary);
-        }
-
-        /* ========== 底部导航 ========== */
-        .article-footer {
-            margin-top: 4rem;
-            padding-top: 2rem;
-            border-top: 1px solid var(--border);
-        }
-
-        .nav-section {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1rem;
-        }
-
-        @media (max-width: 640px) {
-            .nav-section { grid-template-columns: 1fr; }
-        }
-
-        .nav-item {
-            padding: 1rem;
-            background: var(--entry);
-            border-radius: 8px;
-            text-decoration: none;
-            border: 1px solid var(--border);
-            transition: all 0.2s ease;
-        }
-
-        .nav-item:hover {
-            border-color: var(--primary);
-            background: var(--tertiary);
-        }
-
-        .nav-label { font-size: 0.7rem; color: var(--secondary); margin-bottom: 0.3rem; }
-        .nav-title { font-size: 0.9rem; font-weight: 600; color: var(--primary); }
-
-        /* 动画 */
-        .fade-in {
-            animation: fadeIn 0.5s ease-out;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: none; }
-        }
-    </style>
-</head>
-
-<body id="top">
-    {{- partial "header.html" . -}}
-    
-    <main class="main">
-        <div class="container">
-            <div class="article-wrapper">
-                {{/* ========== 主内容区 ========== */}}
-                <article class="article fade-in">
-                    <header class="article-header">
-                        <h1 class="article-title">{{ .Title }}</h1>
-                        
-                        <div class="article-meta">
-                            {{ with .Date }}
-                            <span>📅 {{ . | time.Format "2006-01-02" }}</span>
-                            {{ end }}
-                            
-                            {{ with .ReadingTime }}
-                            <span>⏱️ {{ . }} 分钟阅读</span>
-                            {{ end }}
-                            
-                            {{ with .WordCount }}
-                            <span>📝 {{ . }} 字</span>
-                            {{ end }}
-                            
-                            <span>👁️ <span class="goatcounter-count" data-goatcounter-path="{{ .RelPermalink }}">...</span></span>
-                        </div>
-
-                        {{ with .Params.tags }}
-                        <div class="article-tags">
-                            {{ range . }}
-                            <a href="{{ "tags/" | relLangURL }}{{ . | urlize }}" class="article-tag">#{{ . }}</a>
-                            {{ end }}
-                        </div>
-                        {{ end }}
-                    </header>
-
-                    {{ with .Params.cover }}
-                    {{ if .image }}
-                    <div class="article-cover">
-                        <img src="{{ .image | relURL }}" alt="{{ .alt | default $.Title }}" loading="lazy">
-                        {{ with .caption }}
-                        <p class="cover-caption">{{ . }}</p>
-                        {{ end }}
-                    </div>
-                    {{ end }}
-                    {{ end }}
-
-                    {{ if and .Site.Params.enableAds .Site.Params.ads.showOnPosts }}
-                    <div class="article-ad-top">
-                        {{ partial "advertising.html" . }}
-                    </div>
-                    {{ end }}
-
-                    <div class="article-content">
-                        {{ .Content }}
-                    </div>
-
-                    {{ if and .Site.Params.enableAds .Site.Params.ads.showOnPosts }}
-                    <div class="article-ad-bottom">
-                        {{ partial "advertising.html" . }}
-                    </div>
-                    {{ end }}
-
-                    <footer class="article-footer">
-                        <div class="nav-section">
-                            {{ with .PrevInSection }}
-                            <a href="{{ .RelPermalink }}" class="nav-item">
-                                <div class="nav-label">← 上一篇</div>
-                                <div class="nav-title">{{ .Title }}</div>
-                            </a>
-                            {{ end }}
-                            
-                            {{ with .NextInSection }}
-                            <a href="{{ .RelPermalink }}" class="nav-item" style="text-align: right;">
-                                <div class="nav-label">下一篇 →</div>
-                                <div class="nav-title">{{ .Title }}</div>
-                            </a>
-                            {{ end }}
-                        </div>
-                    </footer>
-                </article>
-
-                {{/* ========== 侧边栏 ========== */}}
-                <aside class="article-sidebar fade-in">
-                    {{ if and .Site.Params.enableAds .Site.Params.ads.showOnPosts }}
-                    {{ $ads := .Site.Data.ads }}
-                    {{ if $ads }}
-                    <div class="sidebar-ad">
-                        <span class="sidebar-ad-label">Sponsored</span>
-                        <div class="sidebar-ad-list">
-                            {{ range first 2 $ads }}
-                            <a href="{{ .url }}" class="sidebar-ad-item" target="_blank" rel="sponsored noopener">
-                                <h5 class="sidebar-ad-item-title">{{ .title }}</h5>
-                                <p class="sidebar-ad-item-desc">{{ .description }}</p>
-                            </a>
-                            {{ end }}
-                        </div>
-                    </div>
-                    {{ end }}
-                    {{ end }}
-
-                    {{ if gt (len .TableOfContents) 50 }}
-                    <div class="toc-sidebar">
-                        <h4 class="toc-title">目录</h4>
-                        <nav class="toc-list">
-                            {{ .TableOfContents }}
-                        </nav>
-                    </div>
-                    {{ end }}
-                </aside>
-            </div>
-        </div>
-    </main>
-    
-    {{- partial "footer.html" . -}}
-</body>
-
-</html>
+{{- end }}{{/* end main */}}

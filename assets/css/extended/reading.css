@@ -1,0 +1,57 @@
+/* Afterword: topics, series navigation and suggestions */
+.post-footer .topic-chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.topic-chips a{
+ display:inline-flex;align-items:center;gap:5px;padding:6px 13px;
+ color:var(--copper);background:color-mix(in srgb,var(--copper) 7%,var(--theme));
+ border:1px solid color-mix(in srgb,var(--copper) 17%,transparent);border-radius:20px;
+ font-size:14px;line-height:1.5;transition:background .2s,border-color .2s
+}
+.topic-chips span{font-family:monospace;opacity:.8}
+.post-footer .topic-chips a:hover{border-color:currentColor;text-decoration:none}
+.post-footer .chapters{
+ background:linear-gradient(115deg,var(--wash),var(--entry));
+ border:1px solid var(--border);border-radius:15px;margin:22px 0
+}
+.chapters summary{
+ display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;
+ gap:14px;cursor:pointer;padding:18px 22px;list-style:none
+}
+.chapters summary::-webkit-details-marker{display:none}
+.chapters summary small{display:block;font-size:13px;color:var(--accent);letter-spacing:.1em;margin-bottom:3px}
+.chapters summary strong{font-size:18px;font-weight:600;line-height:1.5}
+.chapters .chapter-count{font-size:14px;color:var(--secondary);font-variant-numeric:tabular-nums}
+.chapters svg{color:var(--accent);transition:transform .24s}
+.chapters[open] svg{transform:rotate(180deg)}
+.chapters ol,.also-read ol{padding:0;margin:0;list-style:none;counter-reset:entry}
+.chapters ol{border-top:1px solid var(--border);padding:10px}
+.chapters li,.also-read li{counter-increment:entry}
+.chapters li>a,.chapters li>span{display:grid;grid-template-columns:28px 1fr auto;gap:6px;border-radius:9px;padding:11px 12px;font-size:15px;line-height:1.65}
+.chapters li>a::before,.chapters li>span::before,.also-read a::before{
+ content:counter(entry,decimal-leading-zero);font:14px/1.8 ui-monospace,monospace;color:var(--copper)
+}
+.chapters [aria-current=page]{color:var(--accent);font-weight:600;background:var(--entry)}
+.chapters li small{align-self:center;font-size:12px}
+.post-footer .also-read{margin:38px 0 0}
+.also-read h2{font-size:20px;font-weight:650;display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.also-read h2:before{content:"";width:6px;height:17px;background:var(--copper);border-radius:8px 0}
+.also-read li+li{border-top:1px dashed var(--border)}
+.also-read a{
+ display:grid;grid-template-columns:28px minmax(0,1fr) 22px;align-items:start;
+ gap:5px 10px;padding:17px 2px;line-height:1.6
+}
+.also-read strong{font-size:17px;font-weight:550}
+.also-read small{grid-column:2;color:var(--secondary);font-size:13px;font-variant-numeric:tabular-nums}
+.also-read a span{grid-area:1/3;color:var(--accent)}
+.post-footer :is(.also-read,.chapters) a:is(:hover,:focus-visible){color:var(--copper);text-decoration:none;background:color-mix(in srgb,var(--copper) 5%,transparent)}
+.post-footer .also-read+.neighbors{margin-top:12px}
+@media(max-width:560px){
+ .chapters summary{padding:14px;gap:6px 10px;grid-template-columns:minmax(0,1fr) 18px}
+ .chapters summary svg{grid-area:1/2/3/3;align-self:center}
+ .chapters .chapter-count{font-size:13px}
+ .chapters ol{padding:6px}
+ .chapters li>a,.chapters li>span{grid-template-columns:22px 1fr;padding:10px 7px}
+ .chapters li small{grid-column:2}
+ .also-read a{grid-template-columns:24px minmax(0,1fr);gap:6px}
+ .also-read strong,.chapters summary strong{font-size:16px}
+ .also-read a span{display:none}
+}

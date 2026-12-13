@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+ <g class="distant">
+  <path fill="var(--far)" d="M0 366L65 382 115 354 162 374 264 251 321 304 362 253 527 379 930 315 1245 393 1353 261 1401 302 1450 221 1484 256 1508 240 1600 354V571H0Z"/>
+  <path fill="var(--foam)" opacity=".8" d="M196 331L264 251 321 304 267 278 277 303 244 292ZM1401 302L1450 221 1484 256 1508 240 1566 312 1506 266 1475 278 1452 242 1459 286 1439 268Z"/>
+  <path fill="var(--hill)" d="M0 302L130 423 157 412 204 445 349 351 637 459 1045 342 1238 394 1344 348 1499 431 1600 371V594H0Z"/>
+ </g>
+ <path class="fog" fill="var(--haze)" d="M-130 450Q43 394 213 439T510 393L491 470H-130ZM1139 417Q1270 381 1427 428T1700 413V471Z"/>
+ <path fill="var(--pine)" d="M0 411Q130 435 302 531H1253Q1560 460 1600 413V600H0Z"/>
+ <path fill="var(--water)" d="M0 536H1600V900H0Z"/>
+ <path opacity=".25" fill="var(--hill)" d="M0 539L217 558 114 666 62 623 0 648ZM1600 540L1270 560 1431 630 1450 700 1514 639Z"/>
+ <path stroke="var(--foam)" opacity=".7" stroke-width="2" d="M17 571h138m50 0h80m-114 12h90M29 686h90m90-46h106m1077-56h107m-72 90h130m-255-53h45m-64-57h92"/>
+ <g transform="translate(0 714)">
+  <path fill="var(--rock)" d="M0 0H180V12H0ZM65 0H74V53H65ZM161-18H171V47H161ZM116-15H124V36H116Z"/>
+  <path stroke="var(--gold)" stroke-width="2" d="M0 2H180M166-16V-72"/>
+  <path fill="var(--gold)" d="M158-71H174V-51H158Z"/>
+  <path fill="var(--rock)" d="M154-71L166-83 178-71Z"/>
+  <path fill="none" stroke="var(--rock)" d="M70-7Q92 8 119-7T166-9"/>
+ </g>
+ <path fill="var(--near)" d="M0 676Q80 734 95 790T339 832L1298 876Q1378 759 1458 768T1600 646V900H0Z"/>
+</svg>

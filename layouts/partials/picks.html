@@ -1,0 +1,2 @@
+<h2 class="sub">精选文章 <a href="/zh/articles/">全部文章 →</a></h2>
+{{ range site.Params.picks }}{{ with site.GetPage . }}<a class="pick" href="{{ .RelPermalink }}"><small>{{ .Parent.Title }}</small><strong>{{ .Title }}</strong> →</a>{{ end }}{{ end }}

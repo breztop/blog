@@ -1,0 +1,36 @@
+{{ $pager := .Paginator }}
+{{ $zh := eq .Lang "zh" }}
+<section class="library">
+  <h1>{{ .Title }} <small>{{ $pager.TotalNumberOfElements }}{{ if $zh }} 篇{{ end }}</small></h1>
+  <nav class="filters" aria-label="{{ if $zh }}按栏目筛选{{ else }}Sections{{ end }}">
+    <a href="/{{ .Lang }}/articles/" {{ if eq .Section "articles" }}aria-current="true"{{ end }}>{{ if $zh }}全部{{ else }}All{{ end }}</a>
+    {{ range partial "subjects.html" . }}
+      <a href="{{ .RelPermalink }}" {{ if eq $.RelPermalink .RelPermalink }}aria-current="true"{{ end }}>{{ .Title }}</a>
+    {{ end }}
+    <a href="/{{ .Lang }}/tags/">{{ if $zh }}标签{{ else }}Tags{{ end }}</a>
+  </nav>
+  {{ if ne .Section "articles" }}
+    <nav class="topics">
+      {{ range site.Taxonomies.categories.Alphabetical }}
+        {{ if where .Pages "Section" $.Section }}<a class="tag-item" href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>{{ end }}
+      {{ end }}
+    </nav>
+  {{ end }}
+  <div class="catalog">
+    {{ range $pager.Pages }}
+      <article>
+        <div class="dateline"><time>{{ .Date.Format "2006.01.02" }}</time><span>{{ .FirstSection.Title }}{{ with .Params.categories }} · {{ index . 0 }}{{ end }}</span><span>{{ .ReadingTime }} {{ if $zh }}分钟{{ else }}min{{ end }}</span></div>
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p>{{ or .Description .Summary | plainify | truncate 120 }}</p>
+      </article>
+    {{ end }}
+  </div>
+  {{ if gt $pager.TotalPages 1 }}
+    <nav class="pages" aria-label="{{ if $zh }}文章分页{{ else }}Pagination{{ end }}">
+      {{ with $pager.Prev }}<a href="{{ .URL }}" rel="prev" aria-label="{{ if $zh }}上一页{{ else }}Previous{{ end }}">←</a>{{ end }}
+      {{ range $pager.Pagers }}<a href="{{ .URL }}" {{ if eq .PageNumber $pager.PageNumber }}aria-current="page"{{ end }}>{{ .PageNumber }}</a>{{ end }}
+      {{ with $pager.Next }}<a href="{{ .URL }}" rel="next" aria-label="{{ if $zh }}下一页{{ else }}Next{{ end }}">→</a>{{ end }}
+    </nav>
+  {{ end }}
+  <a href="/{{ .Lang }}/archives/" class="older">{{ if $zh }}查看完整归档{{ else }}Full archive{{ end }} →</a>
+</section>

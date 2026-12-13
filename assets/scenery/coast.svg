@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+ <g class="distant">
+   <path fill="var(--far)" d="M0 438L79 429 128 397 196 402 222 387 316 452H1209L1337 426 1353 408 1463 371 1536 423 1600 407V481H0Z"/>
+   <path fill="var(--hill)" d="M0 407L31 426 64 413 87 445 138 451 191 461 0 487ZM1600 358L1556 377 1539 402 1478 421 1462 439 1354 461 1600 478Z"/>
+ </g>
+ <path class="fog" fill="var(--haze)" d="M-100 443Q227 467 433 442L1724 449V476H-100Z"/>
+ <path fill="var(--water)" d="M0 464H1600V900H0Z"/>
+ <path opacity=".53" fill="var(--hill)" d="M0 532Q155 595 358 516T926 557T1600 504V900H0Z"/>
+ <path fill="var(--water)" d="M0 593Q140 655 490 590L1260 580 1600 627V785H0Z"/>
+ <g fill="none" stroke="var(--foam)" stroke-linecap="round">
+   <path d="M37 491h86m9 0h30m-83 41h117m-11-18h102m-129 47h91m1199-45h45m-101 0h39m-64-25h72m-108 58h134m-55 40h115"/>
+   <path stroke-width="4" opacity=".8" d="M-12 657q170-94 276 8t1081 15q109-81 286-59M-25 696q88-55 155-32m1250-21q108-18 221 21"/>
+ </g>
+ <g transform="translate(107 530)">
+  <path fill="var(--rock)" d="M-137-14L-96 2-61-18 31-28 61 8 79 53 124 63 146 90-140 121Z"/>
+  <path fill="var(--pine)" d="M-119-29Q-68-41-36-29T32-33L61 8 12-11-20-7-33 8-116 17Z"/>
+  <path fill="var(--sand)" d="M-34-26L-19-175H19L33-26Z"/>
+  <path fill="#b65143" d="M-26-105L-22-145H22L26-105ZM-32-42L-29-77H29L32-42Z"/>
+  <path fill="var(--rock)" opacity=".36" d="M7-175H19L33-26H-2Z"/>
+  <path fill="var(--rock)" d="M-30-183H30V-173H-30ZM-18-183V-212H18V-183ZM-26-212L0-233 26-212ZM-7-25V-53H7V-25M-4-117H4V-131H-4M-4-81H4V-95H-4Z"/>
+  <path fill="#ffdf90" d="M-14-208H-2V-187H-14ZM2-208H14V-187H2Z"/>
+  <path fill="none" stroke="var(--rock)" stroke-width="2" d="M-29-183V-196H29V-183M0-227V-246"/>
+  <path class="beam" fill="#fff2bd" d="M15-202L329-237V-149L15-193Z"/>
+  <path fill="var(--sand)" d="M-85-30V-67H-35V-30Z"/><path fill="#b65143" d="M-94-66L-62-89-27-66Z"/>
+  <path fill="var(--rock)" d="M-66-30V-52H-55V-30Z"/>
+ </g>
+ <path fill="var(--rock)" d="M1600 553L1568 522 1531 547 1500 549 1482 601 1422 629 1380 700H1600Z"/>
+ <path fill="var(--pine)" d="M1600 536L1563 510 1518 530 1499 563 1460 583 1569 570 1600 588Z"/>
+ <path fill="var(--sand)" d="M0 687Q168 722 280 816T1345 783Q1388 691 1600 666V900H0Z"/>
+ <path fill="none" stroke="var(--foam)" stroke-width="12" opacity=".73" d="M0 681Q168 716 280 810T1345 777Q1388 685 1600 660"/>
+ <path fill="var(--near)" d="M0 735L64 707 99 744 156 755 185 794 220 783 340 900H0ZM1600 712L1542 756 1492 732 1420 844 1300 900H1600Z"/>
+</svg>

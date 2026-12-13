@@ -1,0 +1,7 @@
+{{- $index := slice -}}
+{{- range where site.RegularPages "Section" "in" site.Params.mainSections -}}
+  {{- if not (or .Params.searchHidden .Params.archiveOnly) -}}
+    {{- $index = $index | append (dict "title" .Title "section" .FirstSection.Title "tags" .Params.tags "categories" .Params.categories "series" .Params.series "content" .Plain "summary" .Summary "permalink" .Permalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- $index | jsonify -}}
