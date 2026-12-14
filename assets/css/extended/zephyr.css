@@ -144,3 +144,7 @@ html[data-theme=dark] .sky #theme-toggle{transform:rotate(180deg)}
  .samples{grid-template-columns:1fr}
  .dossier header{padding:20px 0 28px}
 }
+
+.display-ad{width:100%;min-width:0;margin:32px 0;text-align:center;color:var(--secondary)}
+.display-ad small{display:block;margin-bottom:8px;font:12px/1.5 system-ui}
+.display-ad:has(ins[data-ad-status="unfilled"]){display:none}

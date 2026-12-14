@@ -47,6 +47,9 @@
   {{- end }}
 
   <hr class="article-end">
+  {{ if and (in site.Params.mainSections .Section) (not .Params.archiveOnly) }}
+    {{ partial "adsense.html" . }}
+  {{ end }}
   <footer class="post-footer">
     <button id="copy-url">{{ if eq .Lang "zh" }}复制文章链接{{ else }}Copy link{{ end }}</button>
     {{ with .OutputFormats.Get "markdown" }} · <a href="{{ .RelPermalink }}">Markdown</a>{{ end }}

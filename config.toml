@@ -68,8 +68,13 @@ isPlainText = true
 tag = "tags"
 category = "categories"
 series = "series"
-[params.promotion]
+[params.adsense]
 enabled = true
+client = "ca-pub-3673227983777685"
+slot = "4502692955"
+
+[params.promotion]
+enabled = false
 sponsored = false
 title = "好吃小镇 · 逛逛我的美食街"
 titleEn = "Snack Town · Explore the food street"

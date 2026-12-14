@@ -1,0 +1,12 @@
+{{ with site.Params.adsense }}
+  {{ if and .enabled .client .slot }}
+  <aside class="display-ad" aria-label="{{ i18n "sponsorLabel" }}">
+    <small>{{ if eq site.Language.Lang "zh" }}广告{{ else }}Advertisements{{ end }}</small>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ .client }}" crossorigin="anonymous"></script>
+    <ins class="adsbygoogle" style="display:block"
+         data-ad-client="{{ .client }}" data-ad-slot="{{ .slot }}"
+         data-ad-format="auto" data-full-width-responsive="false"></ins>
+    <script>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </aside>
+  {{ end }}
+{{ end }}
