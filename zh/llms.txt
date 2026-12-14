@@ -1,0 +1,65 @@
+# 微风中的快乐
+
+> 微风中的快乐（breeze）关注技术与未来，分享 AI 实践、网络协议、软件工程和独立游戏开发记录。
+
+- [作者与合作](https://blog.brez.top/zh/about/)
+- [B 站 · 微风中的快乐](https://space.bilibili.com/630698674)
+- 微信公众号：微风中的快乐
+
+## AI
+- [AI替我们干活以后，人类会忘掉多少技术？](https://blog.brez.top/zh/ai/ai-forgotten-foundations/) · [Markdown](https://blog.brez.top/zh/ai/ai-forgotten-foundations/index.md) — 微风中的快乐: AI接走了工作，也接走了人练习和成长的机会。等到底层的人离开，后来者要怎样重新接起整套技术？
+- [“人工智能技能”毫无价值](https://blog.brez.top/zh/ai/ai-skills-worthless/) · [Markdown](https://blog.brez.top/zh/ai/ai-skills-worthless/index.md) — 微风中的快乐
+- [电车难题：AI竟然保住自己，让电车撞向20个人](https://blog.brez.top/zh/ai/ai-trolley-decision/) · [Markdown](https://blog.brez.top/zh/ai/ai-trolley-decision/index.md) — 微风中的快乐
+- [为了退350英镑，AI给议员办公室发了50封邮件](https://blog.brez.top/zh/ai/ai-refund-assistant/) · [Markdown](https://blog.brez.top/zh/ai/ai-refund-assistant/index.md) — 微风中的快乐
+- [AI让黑箱更深，懂底层的人却更重要了](https://blog.brez.top/zh/ai/ai-black-box/) · [Markdown](https://blog.brez.top/zh/ai/ai-black-box/index.md) — 微风中的快乐: AI让越来越多人能够直接得到结果，也让实现过程离我们越来越远。日常处理底层交互的人会减少，但理解机制、核验结果、处理异常的能力会更加重要。
+- [AI越来越能干，年轻人的第一份工作怎么办？](https://blog.brez.top/zh/ai/ai-first-job/) · [Markdown](https://blog.brez.top/zh/ai/ai-first-job/index.md) — 微风中的快乐: 人人都在谈效率，我更关心那些还没机会证明自己的人。经验从哪里来，第一份工资又从哪里来？
+- [在家部署 DeepSeek 大模型要花多少钱？](https://blog.brez.top/zh/ai/family-ai-expanded/) · [Markdown](https://blog.brez.top/zh/ai/family-ai-expanded/index.md) — 微风中的快乐: AI会改变人类的生活方式，是生活的方方面面，如果每一个人都使用，那么为什么家庭（家族）不自己部署呢？
+- [现在部署一套自己的 AI，要花多少钱？](https://blog.brez.top/zh/ai/family-ai/) · [Markdown](https://blog.brez.top/zh/ai/family-ai/index.md) — 微风中的快乐: 四张 RTX PRO 6000、512GB 内存，约70万元的整机预算，以及家庭 AI 的降价空间。
+
+## 创作
+- [Godot 作品访谈：君王之塔（Sovereign Tower）](https://blog.brez.top/zh/creation/godot/godot-sovereign-tower/) · [Markdown](https://blog.brez.top/zh/creation/godot/godot-sovereign-tower/index.md) — Hugo Locurcio: Wild Wits Games 的 Paul Mozet 和 Lisa Garnier 分享《君王之塔》的开发经历：时间回溯、叙事设计、美术流程与 Godot 使用体验。
+- [Plotshot：让一束光解谜，也让它守住前哨](https://blog.brez.top/zh/creation/godot/plotshot-devlog-01/) · [Markdown](https://blog.brez.top/zh/creation/godot/plotshot-devlog-01/index.md) — 微风中的快乐: 介绍我正在开发的 Plotshot：用炮台与机关连锁点亮水晶，再把光路布置带进前哨战场。后续会逐篇聊机关、关卡、角色和编辑器。
+
+## 见闻
+- [以色列的间谍软件如此高级且朴实无华！](https://blog.brez.top/zh/discovery/news/israeli-ad-spyware/) · [Markdown](https://blog.brez.top/zh/discovery/news/israeli-ad-spyware/index.md) — 微风中的快乐
+- [英伟达欠我价值十亿美元的股票](https://blog.brez.top/zh/discovery/translations/nvidia-stock/) · [Markdown](https://blog.brez.top/zh/discovery/translations/nvidia-stock/index.md) — Eric Gullichsen: Eric Gullichsen 原文逐句中文译文，发表于2026年9月。
+- [旅行者1号，祝你「1光日快乐」](https://blog.brez.top/zh/discovery/news/voyager-one-light-day/) · [Markdown](https://blog.brez.top/zh/discovery/news/voyager-one-light-day/index.md) — 微风中的快乐: 旅行者1号即将离地球1光日。光走一天的距离，高铁要走约8440年，飞机要飞约3280年，相当于沿地球赤道绕约64.6万圈。
+- [日本首相公开警告：立即打补丁！PHP漏洞为何惊动全球？](https://blog.brez.top/zh/discovery/news/php2shell/) · [Markdown](https://blog.brez.top/zh/discovery/news/php2shell/index.md) — 微风中的快乐: PHP底层高危漏洞引发全球紧急修复。从日本首相公开预警，到AI加速漏洞挖掘，再到政府旧系统困局：真正的技术进步，必须包括持续更新的能力。
+
+## 技术
+- [布隆过滤器如何节省内存？从工作原理到容量估算](https://blog.brez.top/zh/tech/algorithms/bloom-filter/) · [Markdown](https://blog.brez.top/zh/tech/algorithms/bloom-filter/index.md) — 微风中的快乐: 用 8 个二进制位讲清布隆过滤器，算法下的内存用量和时间的节省。
+- [C++ 程序如何退出？](https://blog.brez.top/zh/tech/cpp/cpp-exit/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-exit/index.md) — 微风中的快乐: 从 main 返回、主动结束进程、响应外部信号，分别会执行哪些清理？按语言、标准库和操作系统三层讲清 C++ 程序的退出路径。
+- [C++20 约束与概念：把模板的要求写在前面](https://blog.brez.top/zh/tech/cpp/cpp-concepts/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-concepts/index.md) — 微风中的快乐: 模板能接收一个类型，不代表这个类型支持函数里要做的操作。从 a + b 开始，看看 concept 和 requires 怎样写清要求，再检查成员类型、返回结果和常用标准库概念。
+- [C++ SFINAE：让不合适的模板退场，再用 Concepts 写清约束](https://blog.brez.top/zh/tech/cpp/cpp-sfinae/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-sfinae/index.md) — 微风中的快乐: 同样是没有 size() 成员，为什么有时换个重载就能继续，有时却直接报错？从立即上下文、enable_if 和 void_t 出发，读懂 SFINAE，再对照 C++20 的约束。
+- [C++17 折叠表达式：读懂省略号、括号与空参数包](https://blog.brez.top/zh/tech/cpp/cpp-fold-expressions/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-fold-expressions/index.md) — 微风中的快乐: 从四种写法到打印、求和、类型判断和字符串拼接，用展开式看清左右折叠、初值与空包的边界。
+- [匹配歧义、concepts 与嵌套模板](https://blog.brez.top/zh/tech/cpp/cpp-specialization-part-04/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-specialization-part-04/index.md) — 微风中的快乐: 两条偏特化同时命中时，不能靠书写顺序决定。补全规则交集，再看 C++20 约束与嵌套成员模板的声明层次。
+- [山田的网站，为什么显示的却是管理员通知？](https://blog.brez.top/zh/tech/network/cloud-domain-interception/) · [Markdown](https://blog.brez.top/zh/tech/network/cloud-domain-interception/index.md) — 微风中的快乐: 山田开了家书店，访客却收到管理员的通知。从这次拜访，看懂 HTTP 页面替换、HTTPS 加密和网络拦截。
+- [用偏特化匹配指针、数组和类型关系](https://blog.brez.top/zh/tech/cpp/cpp-specialization-part-03/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-specialization-part-03/index.md) — 微风中的快乐: 偏特化不只是填死部分参数。用 T*、T[]、T[N] 和 same_v，理解类型模式的匹配与边界。
+- [为什么 HTTPS 会被阻拦](https://blog.brez.top/zh/tech/packet-capture/https-filing-block/) · [Markdown](https://blog.brez.top/zh/tech/packet-capture/https-filing-block/index.md) — 微风中的快乐: 记录排查 HTTPS 连接重置的过程：从浏览器和客户端的访问差异查到 ClientHello，通过改 SNI、删扩展、加 padding 和分批发送，找出阻断条件，并解释为什么显示不出备案提示页。
+- [函数全特化、重载和 requires](https://blog.brez.top/zh/tech/cpp/cpp-specialization-part-02/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-specialization-part-02/index.md) — 微风中的快乐: 真正的函数全特化怎么写？为什么 requires 示例通常是约束重载？用调用对比，看清主模板选择与全特化的关系。
+- [用全特化为指定类型单独定义模板](https://blog.brez.top/zh/tech/cpp/cpp-specialization-part-01/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-specialization-part-01/index.md) — 微风中的快乐: 全特化不是运行时分支，也不是类继承。用类模板和变量模板理解 template<>、独立成员、声明顺序与头文件中的 inline。
+- [ClientHello：浏览器怎样开始一次 TLS 握手](https://blog.brez.top/zh/tech/packet-capture/clienthello-guide/) · [Markdown](https://blog.brez.top/zh/tech/packet-capture/clienthello-guide/index.md) — 微风中的快乐: 从一张协商单讲起，介绍 ClientHello 在 TLS 握手中的用途，逐项拆解记录头、六个正文字段、常用扩展和一份实际生成的字节示例。
+- [私钥竟然是4：一次CA事故，暴露了HTTPS的信任盲区](https://blog.brez.top/zh/tech/network/eight-bits-of-trust/) · [Markdown](https://blog.brez.top/zh/tech/network/eight-bits-of-trust/index.md) — 微风中的快乐: 八个中间CA的密钥弱到只剩一个字节。比破解速度更值得关注的，是信任出错后，修复能否抵达每一个客户端。
+- [C++ 待决名：读懂 typename、template 和 this->](https://blog.brez.top/zh/tech/cpp/cpp-dependent-names/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-dependent-names/index.md) — 微风中的快乐: 先分清语法消歧，再追踪名字查找。用嵌套类型、成员模板、依赖基类和 ADL，理解模板报错的来由。
+- [C++ 变量模板：把类型映射为值](https://blog.brez.top/zh/tech/cpp/cpp-variable-templates/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-variable-templates/index.md) — 微风中的快乐: 变量模板从 C++14 开始可用。读懂类型相关常量、constexpr 与 inline、默认实参、数值参数包、类静态成员模板和标准库的 _v 写法。
+- [C++ 类模板：从类型推导到模板参数](https://blog.brez.top/zh/tech/cpp/cpp-class-templates/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-class-templates/index.md) — 微风中的快乐: 接着函数模板往下学：用 Box 理解类模板，读懂 CTAD、推导指引、默认实参、非类型形参、模板模板形参和成员函数模板。
+- [dig 是什么，怎样用它查询 DNS](https://blog.brez.top/zh/tech/packet-capture/dig-dns-guide/) · [Markdown](https://blog.brez.top/zh/tech/packet-capture/dig-dns-guide/index.md) — 微风中的快乐: 从一条域名查询开始，介绍 dig 的命令写法、DNS 记录、查询状态和 TTL，以及怎样比较递归与权威服务器的回答。
+- [C++ 函数模板：从类型推导到可变参数](https://blog.brez.top/zh/tech/cpp/cpp-function-templates/) · [Markdown](https://blog.brez.top/zh/tech/cpp/cpp-function-templates/index.md) — 微风中的快乐: 一份循序渐进的函数模板笔记：读懂类型推导、转发引用、默认模板实参、非类型模板形参，以及参数包与折叠表达式。
+- [C++26 中的 std::span 有哪些改进？](https://blog.brez.top/zh/tech/cpp/improved_span_cpp26/) · [Markdown](https://blog.brez.top/zh/tech/cpp/improved_span_cpp26/index.md) — 微风中的快乐: 从安全访问、初始化列表和类型推导看 std::span 的变化。
+
+## 思想录
+- [《己亥杂诗》读后感：求天公降人才，地上先把人筛没了](https://blog.brez.top/zh/thought/reading/closed-doors-reading-11/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-11/index.md) — 微风中的快乐: 天上负责不拘一格，地上负责规格齐全。人才送到门口，先按旧规矩筛一遍。
+- [《少年中国说》读后感：少年负责热血，老爷负责照例](https://blog.brez.top/zh/thought/reading/closed-doors-reading-10/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-10/index.md) — 微风中的快乐: 只读后半篇，少年要承担所有未来；读完前半篇，才看见那些把着位置、只盼自己平安过完这一世的人。
+- [《明清时期“闭关锁国”问题新探》读后感：门换了名字，出门还得谁批准](https://blog.brez.top/zh/thought/reading/closed-doors-reading-09/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-09/index.md) — 微风中的快乐: 词源可以考，政策可以细分。换完名称，仍要回到具体的人：谁能出门，谁被拦住，损失记在谁的账上。
+- [戴逸文章读后感：门关久了，连开窗都算里通外国](https://blog.brez.top/zh/thought/reading/closed-doors-reading-08/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-08/index.md) — 微风中的快乐: 最省心的管理，是先让人看不见外面，再把看不见解释成里面样样都好。
+- [《脱亚论》读后感：刚挤进文明包厢，就开始嫌邻居寒酸](https://blog.brez.top/zh/thought/reading/closed-doors-reading-07/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-07/index.md) — 微风中的快乐: 文章从学习文明走到谢绝恶友，又走到照着西洋人的方式处置邻国。那份进步的焦虑，最后长出了支配别人的野心。
+- [《鲁滨逊漂流续记》读后感：荒岛上忙着种地，到了中国就想开炮](https://blog.brez.top/zh/thought/reading/closed-doors-reading-06/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-06/index.md) — 微风中的快乐: 续集里的鲁滨逊来到中国，开始估算需要多少欧洲军队。他对文明的理解，越来越像一份没有拿到订单的征服方案。
+- [《停滞的帝国》读后感：皇帝在看礼数，来客在看船底](https://blog.brez.top/zh/thought/reading/closed-doors-reading-05/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-05/index.md) — 微风中的快乐: 宫里认真安排来客的座次，来客认真估算帝国的承受能力。那艘旧船的比喻，让两本完全不同的账露了出来。
+- [乾隆敕谕读后感：生意可以做，皇帝必须赢](https://blog.brez.top/zh/thought/reading/closed-doors-reading-04/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-04/index.md) — 微风中的快乐: 商人带着货物来谈交易，皇帝把整场交易解释成赏赐。读这份敕谕，最忙的生意是维护天朝的体面。
+- [一个人开公司可以，别把自己活成一个部门](https://blog.brez.top/zh/thought/solo-company/) · [Markdown](https://blog.brez.top/zh/thought/solo-company/index.md) — 微风中的快乐: AI让一个人能做更多事。我更关心的是，这份自由最后会不会变成给自己安排的无限加班。
+- [思考，将成为一种爱好](https://blog.brez.top/zh/thought/thinking-as-a-hobby/) · [Markdown](https://blog.brez.top/zh/thought/thinking-as-a-hobby/index.md) — 微风中的快乐: 当 AI 接过越来越多脑力工作，我们能否获得思考的自由，又该如何守住独立判断的能力？
+- [以日为鉴：当就业、学历与养老压力交汇](https://blog.brez.top/zh/thought/japan-social-change/) · [Markdown](https://blog.brez.top/zh/thought/japan-social-change/index.md) — 微风中的快乐: 从日本的就业冰河期到少子化与社会保障，看求职、学历、返乡和养老怎样牵动一个家庭的选择。
+- [读马克思论中国：炮舰负责文明，鸦片负责收款](https://blog.brez.top/zh/thought/reading/closed-doors-reading-03/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-03/index.md) — 微风中的快乐: 把两篇文章放在一起读，既能看见天朝的自我欺骗，也能看见文明生意背后的鸦片账本。
+- [《看镜有感》读后感：怕一朵洋花把自己亡了国](https://blog.brez.top/zh/thought/reading/closed-doors-reading-02/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-02/index.md) — 微风中的快乐: 汉唐的气魄挂在嘴边，一朵洋花进门却能引发全套审查。鲁迅从一面铜镜，照到了这种精致的胆怯。
+- [《拿来主义》读后感：全收全烧都痛快，动脑子可太为难了](https://blog.brez.top/zh/thought/reading/closed-doors-reading-01/) · [Markdown](https://blog.brez.top/zh/thought/reading/closed-doors-reading-01/index.md) — 微风中的快乐: 全盘反对的人一把火烧光，全盘接受的人进屋接着抽。真要逐件挑选，诸位又开始等别人发话了。
+

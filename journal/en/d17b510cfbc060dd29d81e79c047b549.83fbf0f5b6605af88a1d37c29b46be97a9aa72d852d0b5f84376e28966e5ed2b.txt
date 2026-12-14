@@ -1,0 +1,3 @@
+Variable parameter template can receive a set of parameters. Next, we often have to export them, calculate their sum, or check whether they meet the same conditions.
+fold expression of C++17, expands the parameter pack into an expression using a combined rule. The key to reading it is to recast the ellipsis into specific brackets.
+01 / Distinguishing parameter pack with …

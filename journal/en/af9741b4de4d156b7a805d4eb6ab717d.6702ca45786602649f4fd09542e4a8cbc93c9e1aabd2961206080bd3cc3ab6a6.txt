@@ -1,0 +1,3 @@
+One template can handle many types. Sometimes, though, one particular set of template arguments needs a different definition.
+Suppose the default label is other, but you want a special label for int. That’s a good place to start with explicit specialization.
+These four articles cover explicit specialization, function specialization and overloading, partial specialization, and …

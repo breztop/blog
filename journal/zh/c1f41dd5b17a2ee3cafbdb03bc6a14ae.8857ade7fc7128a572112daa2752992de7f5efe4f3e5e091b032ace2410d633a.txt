@@ -1,0 +1,4 @@
+全特化可以照顾 int。可如果需求是“所有指针都走另一套规则”，逐个列举具体类型就不现实了。
+偏特化保留模板参数，同时让匹配模式更具体。 本篇使用 C++17 写法。
+01 / 只有一个参数，也能偏特化 cpp 换行 复制 template&lt;class T&gt; struct Box { static constexpr const char* kind = &#34;value&#34;; }; template&lt;class T&gt; struct Box&lt;T*&gt; { static constexpr const char* kind = &#34;pointer&#34;; }; 第二份定义要求实际类型具有 T* 结构。它覆盖一整类指针类型，但指向的类型仍然需要推导。
+对于 Box&lt;int*&gt;，偏特化中的 …

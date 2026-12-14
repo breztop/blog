@@ -1,0 +1,4 @@
+When writing template, there is often a need to call a member with an size() object; without a member, move to another overload.
+It seems to be just a matter of judgment, but testing where it is will change the fate of the entire process.
+The focus of SFINAE is to withdraw the non-applicable template candidate; it does not protect all template errors.
+C++17 is used to describe …

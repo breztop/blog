@@ -1,0 +1,7 @@
+给两个整数求和，可以写一个模板：
+cpp 换行 复制 template&lt;class T&gt; auto add(T a, T b) { return a + b; } 传入 2 和 3，这段代码很好理解。换成两个 std::string，加号表示拼接，也说得通。
+但如果传入两个没有定义加法的对象，函数体里的 a + b 就无法成立。
+模板参数写着 class T，函数却对 T 有一个具体要求：两个这样的对象必须能相加。 C++20 的 Concepts，让这类要求可以直接写在模板入口。
+以下示例使用 C++20。代码按小节逐步补充，同名概念沿用前面的定义。
+给要求起个名字 先把“能相加”写成一个名叫 Addable 的概念：
+cpp 换行 复制 #include &lt;string&gt; template&lt;class T&gt; …

@@ -1,0 +1,4 @@
+Make a sum for two integer numbers. Write an template:
+cpp Wrap Copy template&lt;class T&gt; auto add(T a, T b) { return a + b; } Enter 2 and 3, the code is well understood. In two std::string, plus sign means a combination, which makes sense.
+But if you enter two undefined add-ons, the a + b in function body cannot be created.
+template parameter writes class T, but the …

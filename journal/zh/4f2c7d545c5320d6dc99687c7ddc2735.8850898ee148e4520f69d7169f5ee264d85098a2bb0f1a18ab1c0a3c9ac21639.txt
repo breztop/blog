@@ -1,0 +1,5 @@
+理解了 T* 和 T[N]，还要处理一个现实问题：同一组实参，可能同时匹配多份偏特化。
+本篇先看 C++17 就能表达的匹配交集，再补充 C++20 的约束写法。
+01 / 两条规则可能互相重叠 cpp 换行 复制 template&lt;class T, class U&gt; struct X {}; template&lt;class U&gt; struct X&lt;void, U&gt; {}; template&lt;class T, class U&gt; struct X&lt;T, U*&gt; {}; 一条规则要求第一项是 void，另一条要求第二项是指针。
+X&lt;void, int&gt; 只匹配第一条，X&lt;int, double*&gt; 只匹配第二条。但 X&lt;void, int*&gt; 两条都匹配。
+在这 …

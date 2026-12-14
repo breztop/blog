@@ -1,0 +1,3 @@
+Understands T* and T[N], and also addresses a real problem:The same group of argument, possibly simultaneously matching more copies of partial specialization.
+This article can be expressed by looking at the C++17 intersection of matching and then adding the C++20 binding.
+01 / Two rules may overlap cpp Wrap Copy template&lt;class T, class U&gt; struct X {}; template&lt;class …
