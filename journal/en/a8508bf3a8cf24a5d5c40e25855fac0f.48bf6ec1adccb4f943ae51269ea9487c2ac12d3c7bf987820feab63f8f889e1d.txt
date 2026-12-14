@@ -1,0 +1,4 @@
+The same paragraph is logical. Can it be used simultaneously for int, double and std::string?
+The answer given by function template is:Describe the common logic and then let compiler generate the corresponding function specialization by type.
+This note follows a course of study:
+Definitions template → type deduction → forwarding reference — Default argument — Non-Typesic Shapes …

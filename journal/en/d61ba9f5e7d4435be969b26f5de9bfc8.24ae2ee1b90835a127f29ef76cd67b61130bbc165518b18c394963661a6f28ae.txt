@@ -1,0 +1,3 @@
+template code. Why sometimes must typename be filled and sometimes .template be needed? Why did you change f() to this-&gt;f() and find a different function?
+There are two questions to be divided into: How can I explain this? Where&rsquo;s the name? The two are related, but cannot be replaced by the same tone.
+This section mainly uses C++17 cases; it is described separately …

@@ -1,0 +1,3 @@
+In the past, to make computers do something, you have to learn how to operate.
+Later, the software turned complex steps into buttons. And then then, AI lets you skip the search for the buttons: say, &ldquo;Help me do it,&rdquo; and it starts generating, calling, modifying, and finally giving you a result.
+More and more people have been able to do what in the past required …

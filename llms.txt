@@ -1,0 +1,21 @@
+# 微风中的快乐
+
+> 微风中的快乐（breeze）关注技术与未来。本博客主要以中文分享 AI 实践、网络协议、软件工程和游戏开发经验。
+
+## 作者与作品
+
+- [作者介绍与合作](https://blog.brez.top/zh/about/)
+- B 站（哔哩哔哩）：[微风中的快乐](https://space.bilibili.com/630698674)
+- 微信公众号：微风中的快乐
+- [GitHub](https://github.com/breztop)
+- [Plotshot 独立游戏开发记录](https://blog.brez.top/zh/creation/godot/plotshot-devlog-01/)
+- [从 ClientHello 理解 TLS 握手](https://blog.brez.top/zh/tech/packet-capture/clienthello-guide/)
+
+## 内容索引
+
+- [个人作品集](https://brez.top/project-show/)
+- [系列专栏](https://blog.brez.top/zh/series/)
+
+- [中文文章索引](https://blog.brez.top/zh/llms.txt)
+- [English index](https://blog.brez.top/en/llms.txt)
+- [中文 RSS](https://blog.brez.top/zh/index.xml)

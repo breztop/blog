@@ -1,0 +1,3 @@
+“Special treatment for a certain type of treatment”, is a need. explicit specialization, overload, constraints, are different mechanisms to achieve demand.
+And this one, with similar small examples, separates them. Base example uses C++17; std::integral example requires C++20.
+01 / Real function template explicit specialization cpp Wrap Copy template&lt;class T&gt; const char* …

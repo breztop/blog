@@ -1,0 +1,3 @@
+“给某种类型特殊处理”，是一个需求。全特化、重载、约束，是实现需求的不同机制。
+这一篇用相似的小例子，把它们分清。基础示例使用 C++17；std::integral 示例需要 C++20。
+01 / 真正的函数模板全特化 cpp 换行 复制 template&lt;class T&gt; const char* kind(T) { return &#34;generic&#34;; } template&lt;&gt; inline const char* kind&lt;int&gt;(int) { return &#34;int specialization&#34;; } // kind(7) 使用整数全特化 // kind(2.5) 使用主模板的 double 版本 这里的 template&lt;&gt; 明确引入显式特化 …

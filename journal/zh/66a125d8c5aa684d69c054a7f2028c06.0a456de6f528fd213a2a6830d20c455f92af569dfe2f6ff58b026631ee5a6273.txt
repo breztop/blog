@@ -1,0 +1,5 @@
+函数模板让同一段逻辑适用于不同类型。类模板则把这种思路延伸到数据结构和对象的接口。
+一个 Box&lt;int&gt; 保存整数，一个 Box&lt;double&gt; 保存浮点数。它们来自同一份模板，却是不同的具体类型。
+本篇路线：定义类模板 → 实参推导 → 推导指引 → 默认实参 → 数值形参 → 模板作为参数 → 成员模板。
+下面的示例以 C++17 为主；聚合类的自动实参推导会单独标明 C++20。
+01 / 类模板：先描述结构，再确定类型 cpp 换行 复制 #include &lt;iostream&gt; #include &lt;utility&gt; template&lt;typename T&gt; class Box { public: explicit Box(T value) : …

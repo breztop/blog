@@ -1,0 +1,6 @@
+DNS 的中文名称是域名系统，它保存域名对应的地址等信息。给网站配置域名时，可以把 example.com 的 A 记录设为某个 IPv4 地址，访问者就能通过 DNS 查询到这个地址。
+dig 是查询这些记录的命令行工具。它向 DNS 服务器发送查询，把应答中的状态、记录和响应时间显示出来。它随 BIND 软件提供，名称来自 Domain Information Groper。
+查询架构：查哪个名称、查哪种记录、向哪台 DNS 服务器提问。 例如：
+bash 换行 复制 dig @8.8.8.8 example.com A 这条命令向 8.8.8.8 查询 example.com 的 A 记录。A 记录保存 IPv4 地址，8.8.8.8 是 Google Public DNS 的服务地址。
+查询一个域名的地址 在终端执行：
+bash 换行 复制 …

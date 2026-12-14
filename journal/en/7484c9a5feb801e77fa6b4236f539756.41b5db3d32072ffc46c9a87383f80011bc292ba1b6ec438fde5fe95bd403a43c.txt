@@ -1,0 +1,3 @@
+Original author: Hugo Locurcio Published on 6 November 2026
+Today, from Wild Wits Games Paul Mozet and Lisa Garnier will share their experiences with the use of Godot to develop the new Sovereign Tower. Paul is the host of the game and Lisa is responsible for narrative design and technical art.
+The Tower of Kings is a game played by a well-intended character centred on the …

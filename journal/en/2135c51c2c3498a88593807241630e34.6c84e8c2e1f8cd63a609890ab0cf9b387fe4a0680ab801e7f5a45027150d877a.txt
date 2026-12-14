@@ -1,0 +1,3 @@
+The target opened the web page, the ads on the page were loaded and the spy software attack started.
+The Israeli company Discover-Tech has used advertising as a route to attack. It uses the advertising system to identify the target device and then sends the attack code to the browser of the device. The whole process was hidden in a regular advertising show.
+On October 15, 2026, …

@@ -1,0 +1,3 @@
+I&rsquo;d like to introduce the game I&rsquo;m developing today. Plotshot.
+Imagine a scene in which there was a gunboard, a few organs and a crystal waiting to be lit. You choose the direction of the launch, the beam follows the route, changes the direction around the corner, separates it at the turn-off and triggers the next chain.
+When the last crystal came out, the problem …
