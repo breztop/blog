@@ -1,0 +1,5 @@
+One developer spent about $10,000 and 18.7 billion tokens getting AI to rewrite VS Code. There’s a link to the project at the end.
+Here’s the part I love. He used AI to build a code editor with all the AI features stripped out.
+The whole thing took just 19 days.
+1. Rewriting VS Code in 19 days An intriguing open source project called RSCode recently turned up on GitHub.
+The …

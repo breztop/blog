@@ -7,6 +7,7 @@
 - 微信公众号：微风中的快乐
 
 ## AI
+- [代码已死，AI仅用19天重写了VS Code](https://blog.brez.top/zh/ai/rscode/) · [Markdown](https://blog.brez.top/zh/ai/rscode/index.md) — 微风中的快乐: 一个开发者，花费约1万美元，消耗187亿Token，使用AI重写了VS Code。
 - [AI替我们干活以后，人类会忘掉多少技术？](https://blog.brez.top/zh/ai/ai-forgotten-foundations/) · [Markdown](https://blog.brez.top/zh/ai/ai-forgotten-foundations/index.md) — 微风中的快乐: AI接走了工作，也接走了人练习和成长的机会。等到底层的人离开，后来者要怎样重新接起整套技术？
 - [“人工智能技能”毫无价值](https://blog.brez.top/zh/ai/ai-skills-worthless/) · [Markdown](https://blog.brez.top/zh/ai/ai-skills-worthless/index.md) — 微风中的快乐
 - [电车难题：AI竟然保住自己，让电车撞向20个人](https://blog.brez.top/zh/ai/ai-trolley-decision/) · [Markdown](https://blog.brez.top/zh/ai/ai-trolley-decision/index.md) — 微风中的快乐
