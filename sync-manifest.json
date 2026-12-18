@@ -463,6 +463,19 @@
     "route": "tech/packet-capture/https-filing-block",
     "signature": "f0681f7c34d1be17696a4a91641dba14774c64d3c20364c00279f92ae9cdd469"
   },
+  "iso-usb-partitions": {
+    "bytes": 37669,
+    "files": {
+      "images/ad0363409c9e585b.webp": "16c207aa81992b8b2324e42ec5694cb79c660732fbab1e37dc6c406aaded2bb9",
+      "index.md": "d00750768f7505fa6b8ef381fd53efe994b8ca541aab3200b28208d6496e3358"
+    },
+    "missing": [],
+    "overrides": {
+      "tags": "磁盘分区,文件系统,ISO"
+    },
+    "route": "tech/iso-usb-partitions",
+    "signature": "4a681a7e8cd415136f8301d60b1355d154c17648efc55371c0b59f6ef15f9c60"
+  },
   "israeli-ad-spyware": {
     "bytes": 59471,
     "files": {
