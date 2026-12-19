@@ -451,6 +451,21 @@
     "route": "creation/godot/godot-sovereign-tower",
     "signature": "de15253f19d93be685f50c5d692923f9d8bb4c170198f0020572631a3f852b64"
   },
+  "h264-encoders": {
+    "bytes": 21212,
+    "files": {
+      "delay.c": "97401a7ec23955a54442fee46b3b59b8fcf377e4e375eb34433ec0f2236cf024",
+      "images/ef1da61137c7a4e0.svg": "ef1da61137c7a4e03c5600de7a86f70fb7e7de2636f488271812be19bff854be",
+      "index.md": "2444f6da1c258d02db242555e8d1a2c173c8741d80db5d5aa6bb1437b59b31d2",
+      "vbv.py": "ffe56f8e6d3b858b85d38ee0555535d76d64e4b0e4117198e434033e26e9ffe9"
+    },
+    "missing": [],
+    "overrides": {
+      "tags": "H.264,FFmpeg,视频编码"
+    },
+    "route": "tech/h264-encoders",
+    "signature": "ae9e9eab51e308ce6075a48093b2b59ca5a7b2c6462605c12f9d85ac4de6038a"
+  },
   "https-filing-block": {
     "bytes": 67905,
     "files": {
