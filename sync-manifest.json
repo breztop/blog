@@ -539,6 +539,22 @@
     "route": "discovery/translations/nvidia-stock",
     "signature": "fd5c3232627dffe1eb708c0846fe795a8b03318541c8db0a5123cdc86c382c74"
   },
+  "openrouter-state-of-ai": {
+    "bytes": 192740,
+    "files": {
+      "images/1a652953f438996a.webp": "1b93b9fb17a9167efe0e3a26b4dbceabf7987751fcdc1eb4d48dbcd5c704354d",
+      "images/e86909f757734764.webp": "9a231c68e195b318622690359307ba6b34d8b49ba0cba3a0440b83cff2d63718",
+      "images/f285f252ea4868d9.webp": "0decace765ddcc6167975f84671c41cc28c1925c6bb6fc0003b14b3ba74225b5",
+      "images/f729612c3f158c3f.webp": "7443294e8abf864cecb9686e865510d7b28289c09687cf73907b8450fa9a1261",
+      "index.md": "b643a261d69d45a923d6fe5f2f0e99415c5e2a32d13b3429e8537b9a92d3582c"
+    },
+    "missing": [],
+    "overrides": {
+      "tags": "OpenRouter,智能体,推理成本"
+    },
+    "route": "ai/openrouter-state-of-ai",
+    "signature": "4979a880d1ea53b84ba01cb0ca5ff728c4c1b7cf01f9a09a65c91b27358bde0e"
+  },
   "php2shell": {
     "bytes": 377257,
     "files": {
