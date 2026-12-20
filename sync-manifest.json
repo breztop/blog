@@ -466,6 +466,19 @@
     "route": "tech/h264-encoders",
     "signature": "ae9e9eab51e308ce6075a48093b2b59ca5a7b2c6462605c12f9d85ac4de6038a"
   },
+  "html-lang-locale": {
+    "bytes": 31522,
+    "files": {
+      "images/03416d61a5010cc2.webp": "067f258f606802b5a3e4328955a251915fdee2cae47d980420bf3541a7ad0c85",
+      "index.md": "c52db41e5e54c2d328ae6734d1eb60bbde0436bd30b8cb13fb7da9c81c78797f"
+    },
+    "missing": [],
+    "overrides": {
+      "tags": "HTML,国际化,Open Graph"
+    },
+    "route": "discovery/translations/html-lang-locale",
+    "signature": "76ebe27706813afc87631a544b9bf129797e63aadb12a65c8a315c736bff543f"
+  },
   "https-filing-block": {
     "bytes": 67905,
     "files": {
